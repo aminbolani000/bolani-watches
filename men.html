@@ -10,22 +10,22 @@
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 
     <!-- Primary SEO Meta Tags -->
-    <title>Men's Watches Collection in Pakistan | Metal, Leather, Silicone & Mesh | Bolani Watches</title>
-    <meta name="description" content="Shop VIP quality men's watches in Pakistan at Bolani Watches. Explore premium Metal, Leather, Silicone, and Mesh material watches with Cash on Delivery nationwide. Best prices & stylish designs.">
-    <meta name="keywords" content="Men watches Pakistan, buy men watches online, VIP quality men watches, metal strap watches, leather watches men, silicone watches, mesh strap watches Pakistan, Bolani Watches men collection">
-    <meta name="author" content="Bolani Watches">
+    <title>Men's Watches Collection in Pakistan | Metal, Leather, Silicone & Mesh | Pasha Fashion</title>
+    <meta name="description" content="Shop VIP quality men's watches in Pakistan at Pasha Fashion. Explore premium Metal, Leather, Silicone, and Mesh material watches with Cash on Delivery nationwide. Best prices & stylish designs.">
+    <meta name="keywords" content="Men watches Pakistan, buy men watches online, VIP quality men watches, metal strap watches, leather watches men, silicone watches, mesh strap watches Pakistan, Pasha Fashion men collection">
+    <meta name="author" content="Pasha Fashion">
     <meta name="robots" content="index, follow">
 
     <!-- Open Graph / Social Media Meta Tags (WhatsApp, Facebook, LinkedIn) -->
 <meta property="og:type" content="website">
-<meta property="og:title" content="Men's Watches Collection in Pakistan | Bolani Watches">
+<meta property="og:title" content="Men's Watches Collection in Pakistan | Pasha Fashion">
 <meta property="og:description" content="Explore VIP quality men's wristwatches in Metal, Leather, Silicone, and Mesh materials. Fast delivery across Pakistan with Cash on Delivery.">
 <meta property="og:url" content="https://bolani-watches.vercel.app/men">
 <meta property="og:image" content="https://bolani-watches.vercel.app/images/hero-banner-1.jpg">
 
 <!-- Twitter Meta Tags -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Men's Watches Collection in Pakistan | Bolani Watches">
+<meta name="twitter:title" content="Men's Watches Collection in Pakistan | Pasha Fashion">
 <meta name="twitter:description" content="Explore VIP quality men's wristwatches in Metal, Leather, Silicone, and Mesh materials. Fast delivery across Pakistan with Cash on Delivery.">
 <meta name="twitter:image" content="https://bolani-watches.vercel.app/images/hero-banner-1.jpg">
 
@@ -822,6 +822,229 @@
 
         }
 
+    
+
+        /* =====================================================
+           PASHA FASHION — GRAYSCALE LUXURY THEME
+        ====================================================== */
+        :root {
+            --pf-white: #ffffff;
+            --pf-light: #f1f2f3;
+            --pf-mid: #d9dcdf;
+            --pf-gray: #777d84;
+            --pf-dark: #34383d;
+            --pf-black: #111315;
+        }
+
+        body {
+            background: var(--pf-light);
+            color: var(--pf-dark);
+        }
+
+        .top-header {
+            background: rgba(255, 255, 255, 0.94);
+            border-bottom-color: rgba(17, 19, 21, 0.12);
+        }
+
+        .logo-link,
+        .logo-main,
+        .main-site-link,
+        .section-heading h1,
+        .category-btn,
+        .category-name,
+        .active-filter,
+        .product-title,
+        .product-price {
+            color: var(--pf-black);
+        }
+
+        .logo-link:hover .logo-main,
+        .main-site-link:hover,
+        .product-card:hover .product-title {
+            color: var(--pf-gray);
+        }
+
+        .category-btn,
+        .secondary-filter,
+        .product-card,
+        .empty-products {
+            background: var(--pf-white);
+            border-color: rgba(17, 19, 21, 0.12);
+        }
+
+        .category-btn.active {
+            border-color: var(--pf-black);
+            box-shadow: 0 0 0 1px var(--pf-black), 0 8px 22px rgba(0, 0, 0, 0.10);
+        }
+
+        .category-btn:hover {
+            box-shadow: 0 10px 24px rgba(0, 0, 0, 0.11);
+        }
+
+        .price-filter select {
+            background: #f5f5f5;
+            color: var(--pf-black);
+            border-color: #c8cbd0;
+        }
+
+        .material-badge,
+        .details-btn {
+            background: var(--pf-dark);
+            color: var(--pf-white);
+        }
+
+        .details-btn:hover {
+            background: var(--pf-black);
+        }
+
+        .product-card {
+            position: relative;
+            border-radius: 16px;
+            box-shadow: 0 5px 16px rgba(0, 0, 0, 0.07);
+            transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-6px);
+            border-color: rgba(17, 19, 21, 0.28);
+            box-shadow: 0 18px 34px rgba(0, 0, 0, 0.15);
+        }
+
+        .product-image-box {
+            background: linear-gradient(145deg, #f5f6f7, #e7e9eb);
+        }
+
+        .stock-badge {
+            position: absolute;
+            right: 9px;
+            bottom: 9px;
+            z-index: 3;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 6px 9px;
+            border: 1px solid rgba(25, 135, 84, 0.22);
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.94);
+            color: #167447;
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.10);
+            font-size: 9px;
+            font-weight: 800;
+            letter-spacing: 0.04em;
+            backdrop-filter: blur(6px);
+        }
+
+        .stock-pulse {
+            position: relative;
+            width: 8px;
+            height: 8px;
+            flex: 0 0 8px;
+            border-radius: 50%;
+            background: #20b66b;
+            box-shadow: 0 0 0 0 rgba(32, 182, 107, 0.55);
+            animation: stockPulse 1.7s ease-out infinite;
+        }
+
+        @keyframes stockPulse {
+            0% { box-shadow: 0 0 0 0 rgba(32, 182, 107, 0.55); }
+            70% { box-shadow: 0 0 0 7px rgba(32, 182, 107, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(32, 182, 107, 0); }
+        }
+
+        .stock-badge.out-of-stock {
+            color: #b42318;
+            border-color: rgba(180, 35, 24, 0.22);
+        }
+
+        .stock-badge.out-of-stock .stock-pulse {
+            background: #d92d20;
+            animation: none;
+            box-shadow: 0 0 0 3px rgba(217, 45, 32, 0.12);
+        }
+
+        .site-footer {
+            background: var(--pf-black);
+            color: var(--pf-white);
+        }
+
+        .site-footer span {
+            color: #d9dcdf;
+        }
+
+        @media (max-width: 767px) {
+            /* Exactly two product cards per row on mobile. */
+            .products-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 10px;
+            }
+
+            .product-card {
+                border-radius: 12px;
+            }
+
+            .product-image-box {
+                height: 145px;
+                padding: 6px;
+            }
+
+            .product-body {
+                padding: 9px;
+            }
+
+            .product-title {
+                font-size: 11px;
+                line-height: 1.35;
+            }
+
+            .product-description {
+                display: none;
+            }
+
+            .product-bottom {
+                margin-top: 8px;
+                flex-direction: column;
+                align-items: stretch;
+                gap: 7px;
+            }
+
+            .product-price {
+                font-size: 13px;
+            }
+
+            .details-btn {
+                width: 100%;
+                font-size: 10px;
+                padding: 7px 4px;
+                border-radius: 7px;
+            }
+
+            .stock-badge {
+                right: 5px;
+                bottom: 5px;
+                gap: 4px;
+                padding: 4px 6px;
+                font-size: 7px;
+            }
+
+            .stock-pulse {
+                width: 6px;
+                height: 6px;
+                flex-basis: 6px;
+            }
+        }
+
+        @media (max-width: 360px) {
+            .products-grid { gap: 7px; }
+            .product-image-box { height: 125px; }
+            .product-body { padding: 7px; }
+            .product-price { font-size: 12px; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .stock-pulse { animation: none; }
+            .product-card, .product-image, .float-img { transition: none; animation: none; }
+        }
+
     </style>
 </head>
 
@@ -842,7 +1065,7 @@
         <a href="/" class="logo-link">
 
             <span class="logo-main">
-                BOLANI WATCHES
+                PASHA FASHION
             </span>
 
             <span class="logo-subtitle">
@@ -916,7 +1139,7 @@
                 <div class="category-image">
 
                     <img
-                        src="https://pngimg.com/uploads/watches/watches_PNG101455.png"
+                        src="images/icon/icon1.png"
                         alt="All Material"
                         class="float-img"
                     >
@@ -942,7 +1165,7 @@
                 <div class="category-image">
 
                     <img
-                        src="https://pngimg.com/uploads/watches/watches_PNG9864.png"
+                        src="images/icon/icon2.png"
                         alt="Metal Watch"
                         class="float-img float-delay-1"
                     >
@@ -968,7 +1191,7 @@
                 <div class="category-image">
 
                     <img
-                        src="https://pngimg.com/uploads/watches/watches_PNG9859.png"
+                        src="images/icon/icon3.png"
                         alt="Leather Watch"
                         class="float-img float-delay-2"
                     >
@@ -994,7 +1217,7 @@
                 <div class="category-image">
 
                     <img
-                        src="https://pngimg.com/uploads/watches/watches_PNG101438.png"
+                        src="images/icon/icon4.png"
                         alt="Silicone Watch"
                         class="float-img float-delay-3"
                     >
@@ -1020,7 +1243,7 @@
                 <div class="category-image">
 
                     <img
-                        src="https://pngimg.com/uploads/watches/watches_PNG101442.png"
+                        src="images/icon/icon5.png"
                         alt="Mesh Watch"
                         class="float-img float-delay-4"
                     >
@@ -1875,6 +2098,14 @@
                                 product.price || 0
                             ).toLocaleString();
 
+                        const stockValue =
+                            product.stock ?? product.quantity ?? product.stockQuantity;
+
+                        const isOutOfStock =
+                            product.inStock === false ||
+                            product.isAvailable === false ||
+                            (stockValue !== undefined && Number(stockValue) <= 0);
+
 
 
                         return `
@@ -1903,6 +2134,10 @@
                                         ${escapeHTML(material)}
                                     </span>
 
+                                    <span class="stock-badge ${isOutOfStock ? 'out-of-stock' : ''}">
+                                        <span class="stock-pulse"></span>
+                                        ${isOutOfStock ? 'OUT OF STOCK' : 'IN STOCK'}
+                                    </span>
 
                                 </div>
 
@@ -2006,4 +2241,3 @@
 
 </body>
 </html>
-```
