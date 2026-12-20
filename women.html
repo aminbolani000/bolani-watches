@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Women's Watch Collection - PASHA FASHION</title>
+    <title>Women's Watch Collection - Pasha Fashion</title>
 
     <!-- =====================================================
          FONT AWESOME
@@ -37,9 +37,9 @@
         }
 
         body {
-            background-color: #f6f5f2;
+            background-color: #f4f4f4;
             font-family: 'Plus Jakarta Sans', sans-serif;
-            color: #3e4656;
+            color: #34383d;
             min-height: 100vh;
         }
 
@@ -74,7 +74,7 @@
         .top-header {
             width: 100%;
             background: rgba(246, 245, 242, 0.90);
-            border-bottom: 1px solid rgba(153, 154, 144, 0.20);
+            border-bottom: 1px solid rgba(80, 84, 90, 0.18);
 
             position: sticky;
             top: 0;
@@ -116,13 +116,13 @@
 
             letter-spacing: 0.08em;
 
-            color: #1d2b3a;
+            color: #17191c;
 
             transition: color 0.3s ease;
         }
 
         .logo-wrapper:hover .logo-main {
-            color: #8c7a5b;
+            color: #555b62;
         }
 
         .logo-subtitle {
@@ -134,7 +134,7 @@
 
             text-transform: uppercase;
 
-            color: #6b7280;
+            color: #73777d;
         }
 
 
@@ -143,7 +143,7 @@
         ====================================================== */
 
         .main-site-link {
-            color: #1d2b3a;
+            color: #17191c;
 
             font-size: 14px;
             font-weight: 600;
@@ -205,7 +205,7 @@
 
             font-weight: 700;
 
-            color: #1d2b3a;
+            color: #17191c;
         }
 
         .page-subtitle {
@@ -213,7 +213,7 @@
 
             font-size: 14px;
 
-            color: #6b7280;
+            color: #73777d;
         }
 
 
@@ -258,7 +258,7 @@
 
             border-radius: 16px;
 
-            border: 1px solid rgba(153, 154, 144, 0.30);
+            border: 1px solid rgba(80, 84, 90, 0.28);
 
             background: #ffffff;
 
@@ -283,10 +283,10 @@
         }
 
         .category-btn.active {
-            border-color: #1d2b3a;
+            border-color: #17191c;
 
             box-shadow:
-                0 0 0 2px #1d2b3a,
+                0 0 0 2px #17191c,
                 0 5px 15px rgba(0, 0, 0, 0.08);
         }
 
@@ -368,7 +368,7 @@
 
             text-transform: uppercase;
 
-            color: #1d2b3a;
+            color: #17191c;
 
             text-align: center;
         }
@@ -387,7 +387,7 @@
 
             border-radius: 12px;
 
-            border: 1px solid rgba(153, 154, 144, 0.20);
+            border: 1px solid rgba(80, 84, 90, 0.18);
 
             display: flex;
 
@@ -409,11 +409,11 @@
 
             font-weight: 600;
 
-            color: #1d2b3a;
+            color: #17191c;
         }
 
         .active-filter span {
-            color: #8c7a5b;
+            color: #555b62;
 
             font-weight: 700;
         }
@@ -436,15 +436,15 @@
 
             font-weight: 700;
 
-            color: #3e4656;
+            color: #34383d;
 
             white-space: nowrap;
         }
 
         .price-select {
-            background: #f6f5f2;
+            background: #f4f4f4;
 
-            border: 1px solid rgba(153, 154, 144, 0.30);
+            border: 1px solid rgba(80, 84, 90, 0.28);
 
             border-radius: 8px;
 
@@ -454,17 +454,147 @@
 
             font-weight: 600;
 
-            color: #1d2b3a;
+            color: #17191c;
 
             outline: none;
         }
 
         .price-select:focus {
-            border-color: #1d2b3a;
+            border-color: #17191c;
 
             box-shadow: 0 0 0 2px rgba(29, 43, 58, 0.12);
         }
 
+
+
+        /* Compact price dropdown anchored to its trigger */
+        .price-dropdown {
+            position: relative;
+            width: min(290px, 100%);
+            z-index: 20;
+        }
+
+        .price-dropdown-toggle {
+            width: 100%;
+            min-height: 38px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 8px 12px;
+            border: 1px solid rgba(80, 84, 90, 0.28);
+            border-radius: 9px;
+            background: #fff;
+            color: #17191c;
+            font-size: 12px;
+            font-weight: 600;
+            text-align: left;
+        }
+
+        .price-dropdown-toggle i {
+            flex: 0 0 auto;
+            font-size: 11px;
+            transition: transform 0.2s ease;
+        }
+
+        .price-dropdown.open .price-dropdown-toggle i {
+            transform: rotate(180deg);
+        }
+
+        .price-dropdown-menu {
+            position: absolute;
+            top: calc(100% + 6px);
+            right: 0;
+            left: 0;
+            max-height: 250px;
+            overflow-y: auto;
+            padding: 5px;
+            border: 1px solid rgba(20, 22, 25, 0.14);
+            border-radius: 10px;
+            background: #fff;
+            box-shadow: 0 14px 30px rgba(0, 0, 0, 0.16);
+            z-index: 100;
+        }
+
+        .price-dropdown-menu[hidden] { display: none; }
+
+        .price-option {
+            display: block;
+            width: 100%;
+            padding: 10px 11px;
+            border: 0;
+            border-radius: 7px;
+            background: transparent;
+            color: #34383d;
+            font-size: 12px;
+            font-weight: 600;
+            text-align: left;
+            cursor: pointer;
+        }
+
+        .price-option:hover,
+        .price-option.active {
+            background: #eef0f2;
+            color: #111315;
+        }
+
+        .price-dropdown #priceSort {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            overflow: hidden;
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        /* Animated silver-white glowing stroke around each complete product card */
+        @property --pf-card-angle {
+            syntax: "<angle>";
+            initial-value: 0deg;
+            inherits: false;
+        }
+
+        .product-card {
+            position: relative;
+            isolation: isolate;
+        }
+
+        .product-card > * {
+            position: relative;
+            z-index: 1;
+        }
+
+        .product-card::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            z-index: 6;
+            padding: 2px;
+            border-radius: inherit;
+            background: conic-gradient(
+                from var(--pf-card-angle),
+                transparent 0deg,
+                transparent 235deg,
+                #aeb5bd 270deg,
+                #ffffff 300deg,
+                #7e8791 325deg,
+                transparent 350deg,
+                transparent 360deg
+            );
+            -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            -webkit-mask-composite: xor;
+            mask-composite: exclude;
+            pointer-events: none;
+            animation: pfCardBorderSpin 4s linear infinite;
+        }
+
+        @keyframes pfCardBorderSpin {
+            to { --pf-card-angle: 360deg; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .product-card::after { animation: none; }
+        }
 
         /* =====================================================
            PRODUCTS MAIN
@@ -508,7 +638,7 @@
         .loading-icon {
             font-size: 30px;
 
-            color: #1d2b3a;
+            color: #17191c;
         }
 
         .loading-text {
@@ -516,7 +646,7 @@
 
             font-size: 14px;
 
-            color: #6b7280;
+            color: #73777d;
         }
 
 
@@ -531,7 +661,7 @@
 
             border-radius: 16px;
 
-            border: 1px solid rgba(153, 154, 144, 0.25);
+            border: 1px solid rgba(80, 84, 90, 0.22);
 
             overflow: hidden;
 
@@ -566,7 +696,7 @@
 
             height: 208px;
 
-            background: #f6f5f2;
+            background: #f4f4f4;
 
             overflow: hidden;
 
@@ -602,7 +732,7 @@
             top: 8px;
             left: 8px;
 
-            background: #1d2b3a;
+            background: #17191c;
 
             color: #ffffff;
 
@@ -617,6 +747,46 @@
             text-transform: uppercase;
         }
 
+
+
+        .stock-indicator {
+            position: absolute;
+            right: 8px;
+            top: 8px;
+            z-index: 3;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            padding: 5px 7px;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.94);
+            color: #34383d;
+            font-size: 9px;
+            font-weight: 800;
+            letter-spacing: 0.03em;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+        }
+
+        .stock-indicator-dot {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: #3a9b68;
+            box-shadow: 0 0 0 0 rgba(58,155,104,0.55);
+            animation: stockPulse 1.6s ease-out infinite;
+        }
+
+        .stock-indicator.out-of-stock .stock-indicator-dot {
+            background: #d34b4b;
+            animation: none;
+            box-shadow: none;
+        }
+
+        @keyframes stockPulse {
+            0% { box-shadow: 0 0 0 0 rgba(58,155,104,0.55); }
+            70% { box-shadow: 0 0 0 6px rgba(58,155,104,0); }
+            100% { box-shadow: 0 0 0 0 rgba(58,155,104,0); }
+        }
 
         /* =====================================================
            PRODUCT BODY
@@ -639,7 +809,7 @@
 
             font-weight: 700;
 
-            color: #1d2b3a;
+            color: #17191c;
 
             line-height: 1.4;
 
@@ -653,7 +823,7 @@
         }
 
         .product-card:hover .product-title {
-            color: #8c7a5b;
+            color: #555b62;
         }
 
         .product-description {
@@ -661,7 +831,7 @@
 
             font-size: 12px;
 
-            color: #6b7280;
+            color: #73777d;
         }
 
 
@@ -686,13 +856,13 @@
 
             font-weight: 700;
 
-            color: #1d2b3a;
+            color: #17191c;
         }
 
         .details-button {
             border: none;
 
-            background: #1d2b3a;
+            background: #17191c;
 
             color: #ffffff;
 
@@ -716,7 +886,7 @@
         }
 
         .product-card:hover .details-button {
-            background: #8c7a5b;
+            background: #555b62;
         }
 
 
@@ -735,7 +905,7 @@
 
             border-radius: 16px;
 
-            border: 1px solid rgba(153, 154, 144, 0.20);
+            border: 1px solid rgba(80, 84, 90, 0.18);
         }
 
         .empty-products i {
@@ -751,7 +921,7 @@
 
             font-weight: 600;
 
-            color: #1d2b3a;
+            color: #17191c;
         }
 
         .empty-subtitle {
@@ -759,7 +929,7 @@
 
             font-size: 12px;
 
-            color: #6b7280;
+            color: #73777d;
         }
 
 
@@ -770,7 +940,7 @@
         .footer {
             width: 100%;
 
-            background: #3e4656;
+            background: #34383d;
 
             color: #ffffff;
 
@@ -784,7 +954,7 @@
         }
 
         .footer strong {
-            color: #f6f5f2;
+            color: #f4f4f4;
         }
 
 
@@ -795,7 +965,7 @@
         @media (max-width: 900px) {
 
             .products-grid {
-                grid-template-columns: repeat(3, minmax(0, 1fr));
+                grid-template-columns: repeat(2, minmax(0, 1fr));
 
                 gap: 12px;
             }
@@ -900,14 +1070,21 @@
                 font-size: 11px;
             }
 
-            .price-select {
+            .price-dropdown {
                 flex: 1;
-
                 width: 100%;
+                min-width: 0;
+            }
 
+            .price-dropdown-toggle {
+                min-height: 36px;
                 font-size: 11px;
+                padding: 7px 9px;
+            }
 
-                padding: 6px 8px;
+            .price-option {
+                font-size: 11px;
+                padding: 9px;
             }
 
             .products-main {
@@ -916,7 +1093,7 @@
             }
 
             .products-grid {
-                grid-template-columns: repeat(3, minmax(0, 1fr));
+                grid-template-columns: repeat(2, minmax(0, 1fr));
 
                 gap: 8px;
             }
@@ -934,10 +1111,21 @@
             .material-badge {
                 top: 4px;
                 left: 4px;
-
                 font-size: 8px;
-
                 padding: 2px 5px;
+            }
+
+            .stock-indicator {
+                top: 4px;
+                right: 4px;
+                font-size: 7px;
+                padding: 3px 5px;
+                gap: 3px;
+            }
+
+            .stock-indicator-dot {
+                width: 5px;
+                height: 5px;
             }
 
             .product-body {
@@ -1011,239 +1199,6 @@
                 height: 100px;
             }
 
-        }
-
-
-        /* =====================================================
-           PASHA FASHION - REFINED GREY / WHITE / BLACK THEME
-        ====================================================== */
-        :root {
-            --pf-black: #171717;
-            --pf-dark: #303030;
-            --pf-mid: #666666;
-            --pf-light: #eeeeee;
-            --pf-white: #ffffff;
-        }
-
-        body {
-            background: #f1f1f1;
-            color: var(--pf-dark);
-        }
-
-        .top-header {
-            background: rgba(255, 255, 255, 0.94);
-            border-bottom-color: rgba(0, 0, 0, 0.10);
-        }
-
-        .logo-main, .main-site-link, .page-title, .category-label,
-        .active-filter, .product-title, .product-price, .empty-title,
-        .loading-icon {
-            color: var(--pf-black);
-        }
-
-        .logo-wrapper:hover .logo-main,
-        .product-card:hover .product-title {
-            color: #777777;
-        }
-
-        .logo-subtitle, .page-subtitle, .product-description,
-        .loading-text, .price-filter label {
-            color: #707070;
-        }
-
-        .category-btn, .secondary-filter, .empty-products {
-            background: #ffffff;
-            border-color: rgba(0, 0, 0, 0.13);
-        }
-
-        .category-btn.active {
-            border-color: #222222;
-            box-shadow: 0 0 0 1px #222222, 0 7px 18px rgba(0,0,0,.09);
-        }
-
-        .active-filter span { color: #555555; }
-
-        .price-filter {
-            position: relative;
-            z-index: 20;
-        }
-
-        .price-dropdown {
-            position: relative;
-            width: min(285px, 100%);
-        }
-
-        .price-dropdown-toggle {
-            width: 100%;
-            min-height: 38px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 12px;
-            padding: 8px 12px;
-            border: 1px solid #c9c9c9;
-            border-radius: 9px;
-            background: #f5f5f5;
-            color: #222222;
-            font-size: 12px;
-            font-weight: 700;
-            text-align: left;
-            transition: border-color .25s ease, background .25s ease, box-shadow .25s ease;
-        }
-
-        .price-dropdown-toggle:hover,
-        .price-dropdown.open .price-dropdown-toggle {
-            border-color: #444444;
-            background: #ffffff;
-            box-shadow: 0 4px 14px rgba(0,0,0,.08);
-        }
-
-        .price-dropdown-toggle i {
-            transition: transform .25s ease;
-            flex-shrink: 0;
-        }
-
-        .price-dropdown.open .price-dropdown-toggle i {
-            transform: rotate(180deg);
-        }
-
-        .price-dropdown-menu {
-            position: absolute;
-            top: calc(100% + 7px);
-            right: 0;
-            left: 0;
-            z-index: 100;
-            display: block;
-            max-height: 0;
-            overflow: hidden;
-            opacity: 0;
-            visibility: hidden;
-            transform: translateY(-7px);
-            background: #ffffff;
-            border: 1px solid rgba(0,0,0,.12);
-            border-radius: 10px;
-            box-shadow: 0 14px 32px rgba(0,0,0,.16);
-            transition: max-height .28s ease, opacity .22s ease, transform .22s ease, visibility .22s;
-        }
-
-        .price-dropdown.open .price-dropdown-menu {
-            max-height: 330px;
-            overflow-y: auto;
-            opacity: 1;
-            visibility: visible;
-            transform: translateY(0);
-        }
-
-        .price-option {
-            display: block;
-            width: 100%;
-            padding: 11px 13px;
-            border: 0;
-            border-bottom: 1px solid #eeeeee;
-            background: #ffffff;
-            color: #333333;
-            text-align: left;
-            font-size: 12px;
-            font-weight: 600;
-            transition: background .2s ease, padding-left .2s ease;
-        }
-
-        .price-option:last-child { border-bottom: 0; }
-        .price-option:hover, .price-option.active {
-            background: #eeeeee;
-            color: #111111;
-            padding-left: 17px;
-        }
-
-        .price-select-hidden {
-            position: absolute !important;
-            width: 1px !important;
-            height: 1px !important;
-            opacity: 0 !important;
-            pointer-events: none !important;
-            overflow: hidden !important;
-        }
-
-        .product-card {
-            position: relative;
-            isolation: isolate;
-            border: 1px solid rgba(0,0,0,.12);
-            background: #ffffff;
-            box-shadow: 0 5px 16px rgba(0,0,0,.07);
-            transition: transform .35s ease, box-shadow .35s ease;
-        }
-
-        .product-card::before {
-            content: "";
-            position: absolute;
-            inset: -1px;
-            z-index: -1;
-            border-radius: inherit;
-            background: conic-gradient(from 0deg, transparent 0deg, rgba(130,130,130,.9) 65deg, transparent 130deg, rgba(30,30,30,.7) 210deg, transparent 285deg);
-            opacity: 0;
-            animation: cardGlowSpin 4.5s linear infinite;
-            transition: opacity .3s ease;
-        }
-
-        .product-card::after {
-            content: "";
-            position: absolute;
-            inset: 1px;
-            z-index: -1;
-            border-radius: 15px;
-            background: #ffffff;
-        }
-
-        .product-card:hover::before { opacity: 1; }
-        .product-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 16px 34px rgba(0,0,0,.15), 0 0 16px rgba(120,120,120,.12);
-        }
-
-        @keyframes cardGlowSpin {
-            to { transform: rotate(360deg); }
-        }
-
-        .product-image-container { background: #f2f2f2; }
-        .material-badge {
-            background: #242424;
-            box-shadow: 0 3px 9px rgba(0,0,0,.16);
-        }
-
-        .details-button {
-            background: #222222;
-            transition: background .25s ease, transform .25s ease, box-shadow .25s ease;
-        }
-
-        .details-button:hover {
-            background: #555555;
-            transform: translateY(-1px);
-            box-shadow: 0 4px 10px rgba(0,0,0,.16);
-        }
-
-        .footer { background: #252525; }
-        .footer strong { color: #eeeeee; }
-
-        @media (max-width: 640px) {
-            .products-grid {
-                grid-template-columns: repeat(2, minmax(0, 1fr));
-                gap: 10px;
-            }
-
-            .price-filter {
-                width: 100%;
-                align-items: flex-start;
-                flex-direction: column;
-                gap: 7px;
-            }
-
-            .price-dropdown { width: 100%; }
-            .product-card::after { border-radius: 11px; }
-        }
-
-        @media (prefers-reduced-motion: reduce) {
-            .product-card::before { animation: none; }
-            .product-card, .price-dropdown-menu, .price-dropdown-toggle { transition: none; }
         }
 
     </style>
@@ -1490,7 +1445,7 @@
                         <i class="fa-solid fa-chevron-down"></i>
                     </button>
 
-                    <div class="price-dropdown-menu" id="priceDropdownMenu">
+                    <div class="price-dropdown-menu" id="priceDropdownMenu" hidden>
                         <button type="button" class="price-option active" data-value="ALL">All Prices (Rs. 1,500 - 15,000)</button>
                         <button type="button" class="price-option" data-value="LOW_HIGH">Price: Low to High</button>
                         <button type="button" class="price-option" data-value="HIGH_LOW">Price: High to Low</button>
@@ -1499,7 +1454,7 @@
                         <button type="button" class="price-option" data-value="ABOVE_7000">Above Rs. 7,000</button>
                     </div>
 
-                    <select id="priceSort" class="price-select price-select-hidden" aria-hidden="true" tabindex="-1">
+                    <select id="priceSort" aria-hidden="true" tabindex="-1">
                         <option value="ALL">All Prices (Rs. 1,500 - 15,000)</option>
                         <option value="LOW_HIGH">Price: Low to High</option>
                         <option value="HIGH_LOW">Price: High to Low</option>
@@ -1561,7 +1516,6 @@
 
 
 
- ```html
 <script>
 
 /* =====================================================
@@ -2086,6 +2040,20 @@ function renderProducts(products) {
             product.description ||
             'Premium Quality Women Watch';
 
+        // Show stock status only when the backend provides a recognizable stock field.
+        const stockValue = product.stock ?? product.stockQuantity ?? product.quantity;
+        const hasStockValue = stockValue !== undefined && stockValue !== null;
+        const isInStock = product.inStock === true || product.isAvailable === true ||
+            (hasStockValue && Number(stockValue) > 0);
+        const hasExplicitOutOfStock = product.inStock === false || product.isAvailable === false ||
+            (hasStockValue && Number(stockValue) <= 0);
+        const stockBadge = (isInStock || hasExplicitOutOfStock)
+            ? `<span class="stock-indicator ${isInStock ? 'in-stock' : 'out-of-stock'}">
+                    <span class="stock-indicator-dot"></span>
+                    ${isInStock ? 'IN STOCK' : 'OUT OF STOCK'}
+               </span>`
+            : '';
+
 
 
         return `
@@ -2117,6 +2085,7 @@ function renderProducts(products) {
 
                     </span>
 
+                    ${stockBadge}
 
                 </div>
 
@@ -2202,49 +2171,51 @@ function goToDetail(productId) {
 
 
 
+
 /* =====================================================
-   PRICE DROPDOWN UI
-   Keeps the original priceSort value for applyFilters().
+   COMPACT PRICE DROPDOWN
 ===================================================== */
 function setupPriceDropdown() {
     const dropdown = document.getElementById('priceDropdown');
     const toggle = document.getElementById('priceDropdownToggle');
-    const label = document.getElementById('priceDropdownLabel');
+    const menu = document.getElementById('priceDropdownMenu');
     const select = document.getElementById('priceSort');
+    const label = document.getElementById('priceDropdownLabel');
 
-    if (!dropdown || !toggle || !select) return;
+    if (!dropdown || !toggle || !menu || !select || !label) return;
 
-    const closeDropdown = () => {
+    const closeMenu = () => {
         dropdown.classList.remove('open');
+        menu.hidden = true;
         toggle.setAttribute('aria-expanded', 'false');
     };
 
     toggle.addEventListener('click', () => {
-        const isOpen = dropdown.classList.toggle('open');
-        toggle.setAttribute('aria-expanded', String(isOpen));
+        const isOpen = !menu.hidden;
+        menu.hidden = isOpen;
+        dropdown.classList.toggle('open', !isOpen);
+        toggle.setAttribute('aria-expanded', String(!isOpen));
     });
 
-    dropdown.querySelectorAll('.price-option').forEach(option => {
+    menu.querySelectorAll('.price-option').forEach(option => {
         option.addEventListener('click', () => {
             const value = option.dataset.value;
             select.value = value;
-
-            dropdown.querySelectorAll('.price-option').forEach(item => {
+            label.textContent = option.textContent.trim();
+            menu.querySelectorAll('.price-option').forEach(item => {
                 item.classList.toggle('active', item === option);
             });
-
-            label.textContent = option.textContent.trim();
-            closeDropdown();
+            closeMenu();
             applyFilters();
         });
     });
 
     document.addEventListener('click', event => {
-        if (!dropdown.contains(event.target)) closeDropdown();
+        if (!dropdown.contains(event.target)) closeMenu();
     });
 
     document.addEventListener('keydown', event => {
-        if (event.key === 'Escape') closeDropdown();
+        if (event.key === 'Escape') closeMenu();
     });
 }
 
@@ -2263,6 +2234,10 @@ document.addEventListener(
 );
 
 </script>
+
+
+
+
 
 </body>
 </html>
