@@ -5,7 +5,29 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Women's Watch Collection - Pasha Fashion</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+    <!-- Primary SEO Meta Tags -->
+    <title>Women's Watches Collection in Pakistan | Metal, Leather, Silicone & Mesh | Pasha Fashion</title>
+    <meta name="description" content="Shop VIP quality women's watches in Pakistan at Pasha Fashion. Explore premium Metal, Leather, Silicone, and Mesh material watches with Cash on Delivery nationwide. Best prices & stylish designs.">
+    <meta name="keywords" content="Women watches Pakistan, buy women watches online, VIP quality women watches, metal strap watches, leather watches women, silicone watches, mesh strap watches Pakistan, Pasha Fashion women collection">
+    <meta name="author" content="Pasha Fashion">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph / Social Media Meta Tags (WhatsApp, Facebook, LinkedIn) -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Women's Watches Collection in Pakistan | Pasha Fashion">
+<meta property="og:description" content="Explore VIP quality women's wristwatches in Metal, Leather, Silicone, and Mesh materials. Fast delivery across Pakistan with Cash on Delivery.">
+<meta property="og:url" content="https://bolani-watches.vercel.app/women">
+<meta property="og:image" content="https://bolani-watches.vercel.app/images/hero-banner-1.jpg">
+
+<!-- Twitter Meta Tags -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Women's Watches Collection in Pakistan | Pasha Fashion">
+<meta name="twitter:description" content="Explore VIP quality women's wristwatches in Metal, Leather, Silicone, and Mesh materials. Fast delivery across Pakistan with Cash on Delivery.">
+<meta name="twitter:image" content="https://bolani-watches.vercel.app/images/hero-banner-1.jpg">
 
     <!-- =====================================================
          FONT AWESOME
@@ -37,10 +59,12 @@
         }
 
         body {
-            background-color: #f4f4f4;
-            font-family: 'Plus Jakarta Sans', sans-serif;
-            color: #34383d;
             min-height: 100vh;
+            background-color: #f6f5f2;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            color: #3e4656;
+            display: flex;
+            flex-direction: column;
         }
 
         button,
@@ -53,8 +77,24 @@
             cursor: pointer;
         }
 
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
         a {
             text-decoration: none;
+        }
+
+
+        /* =====================================================
+           CUSTOM CONTAINER
+        ====================================================== */
+
+        .site-container {
+            width: 100%;
+            max-width: 1280px;
+            margin: 0 auto;
         }
 
 
@@ -68,110 +108,70 @@
 
 
         /* =====================================================
-           TOP HEADER
+           HEADER / NAVBAR
         ====================================================== */
 
         .top-header {
             width: 100%;
             background: rgba(246, 245, 242, 0.90);
-            border-bottom: 1px solid rgba(80, 84, 90, 0.18);
-
+            border-bottom: 1px solid rgba(153, 154, 144, 0.20);
             position: sticky;
             top: 0;
             z-index: 50;
-
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
         }
 
-        .header-container {
-            width: 100%;
+        .header-inner {
             max-width: 1280px;
             margin: 0 auto;
-
             padding: 16px 24px;
-
             display: flex;
-            align-items: center;
             justify-content: space-between;
+            align-items: center;
         }
 
-
-        /* =====================================================
-           LOGO
-        ====================================================== */
-
-        .logo-wrapper {
+        .logo-link {
             display: flex;
             flex-direction: column;
+            color: #1d2b3a;
         }
 
         .logo-main {
             font-family: 'Cinzel', serif;
-
             font-size: 30px;
-            line-height: 1.2;
-
+            line-height: 1.1;
             font-weight: 700;
-
-            letter-spacing: 0.08em;
-
-            color: #17191c;
-
+            letter-spacing: 0.06em;
+            color: #1d2b3a;
             transition: color 0.3s ease;
         }
 
-        .logo-wrapper:hover .logo-main {
-            color: #555b62;
+        .logo-link:hover .logo-main {
+            color: #8c7a5b;
         }
 
         .logo-subtitle {
-            margin-top: 3px;
-
             font-size: 10px;
-
             letter-spacing: 0.20em;
-
             text-transform: uppercase;
-
-            color: #73777d;
+            color: #6b7280;
+            margin-top: 3px;
         }
 
-
-        /* =====================================================
-           MAIN SITE BUTTON
-        ====================================================== */
-
         .main-site-link {
-            color: #17191c;
-
+            color: #1d2b3a;
             font-size: 14px;
             font-weight: 600;
-
             display: flex;
             align-items: center;
             gap: 5px;
-
-            transition: 0.3s ease;
+            transition: all 0.3s ease;
         }
 
         .main-site-link:hover {
             text-decoration: underline;
-        }
-
-
-        /* =====================================================
-           PAGE WRAPPER
-        ====================================================== */
-
-        .page-container {
-            width: 100%;
-            max-width: 1280px;
-
-            margin: 0 auto;
-
-            padding-left: 24px;
-            padding-right: 24px;
+            color: #8c7a5b;
         }
 
 
@@ -181,141 +181,102 @@
 
         .filter-section {
             width: 100%;
-
-            padding-top: 24px;
-            padding-bottom: 24px;
+            padding: 24px 24px 0;
         }
 
-
-        /* =====================================================
-           PAGE TITLE
-        ====================================================== */
-
-        .page-title-box {
+        .section-heading {
             text-align: center;
-
             margin-bottom: 24px;
         }
 
-        .page-title {
+        .section-heading h1 {
             font-family: 'Cinzel', serif;
-
             font-size: 36px;
-            line-height: 1.2;
-
+            line-height: 1.25;
             font-weight: 700;
-
-            color: #17191c;
+            color: #1d2b3a;
         }
 
-        .page-subtitle {
-            margin-top: 4px;
-
+        .section-heading p {
             font-size: 14px;
-
-            color: #73777d;
+            color: #6b7280;
+            margin-top: 5px;
         }
 
 
         /* =====================================================
-           CATEGORY FILTER SCROLLER
+           MATERIAL CATEGORY FILTER
         ====================================================== */
 
         .category-scroll {
             display: flex;
-
             justify-content: center;
             align-items: center;
-
             gap: 24px;
-
             overflow-x: auto;
-
-            padding-top: 8px;
-            padding-bottom: 16px;
-
+            padding: 8px 0 16px;
             scrollbar-width: none;
-            -ms-overflow-style: none;
         }
 
         .category-scroll::-webkit-scrollbar {
             display: none;
         }
 
-
-        /* =====================================================
-           CATEGORY BUTTON
-        ====================================================== */
-
         .category-btn {
             flex-shrink: 0;
-
             width: 110px;
-
-            min-height: 116px;
-
-            padding: 12px;
-
-            border-radius: 16px;
-
-            border: 1px solid rgba(80, 84, 90, 0.28);
-
-            background: #ffffff;
-
-            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
-
+            min-height: 112px;
             display: flex;
             flex-direction: column;
-
             align-items: center;
             justify-content: center;
-
-            transition:
-                box-shadow 0.3s ease,
-                border-color 0.3s ease,
-                transform 0.3s ease;
+            background: #ffffff;
+            padding: 12px;
+            border-radius: 16px;
+            border: 1px solid rgba(153, 154, 144, 0.30);
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+            color: #1d2b3a;
         }
 
         .category-btn:hover {
             box-shadow: 0 8px 20px rgba(0, 0, 0, 0.10);
-
             transform: translateY(-2px);
         }
 
         .category-btn.active {
-            border-color: #17191c;
-
+            border-color: #1d2b3a;
             box-shadow:
-                0 0 0 2px #17191c,
-                0 5px 15px rgba(0, 0, 0, 0.08);
-        }
-
-
-        /* =====================================================
-           CATEGORY IMAGE
-        ====================================================== */
-
-        .category-image-wrapper {
-            width: 64px;
-            height: 64px;
-
-            display: flex;
-            align-items: center;
-            justify-content: center;
-
-            position: relative;
+                0 0 0 2px #1d2b3a,
+                0 8px 20px rgba(29, 43, 58, 0.12);
         }
 
         .category-image {
+            width: 64px;
+            height: 64px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .category-image img {
             width: 100%;
             height: 100%;
-
             object-fit: contain;
+        }
+
+        .category-name {
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            margin-top: 8px;
+            color: #1d2b3a;
+            white-space: nowrap;
         }
 
 
         /* =====================================================
-           FLOATING ANIMATION
+           FLOATING WATCH ANIMATION
         ====================================================== */
 
         @keyframes floatEffect {
@@ -356,118 +317,737 @@
 
 
         /* =====================================================
-           CATEGORY LABEL
-        ====================================================== */
-
-        .category-label {
-            margin-top: 8px;
-
-            font-size: 12px;
-
-            font-weight: 700;
-
-            text-transform: uppercase;
-
-            color: #17191c;
-
-            text-align: center;
-        }
-
-
-        /* =====================================================
            SECONDARY FILTER BOX
         ====================================================== */
 
         .secondary-filter {
             margin-top: 16px;
-
             background: #ffffff;
-
             padding: 16px;
-
             border-radius: 12px;
-
-            border: 1px solid rgba(80, 84, 90, 0.18);
-
+            border: 1px solid rgba(153, 154, 144, 0.20);
             display: flex;
-
-            align-items: center;
             justify-content: space-between;
-
+            align-items: center;
             gap: 12px;
-
             flex-wrap: wrap;
         }
 
-
-        /* =====================================================
-           ACTIVE FILTER LABEL
-        ====================================================== */
-
         .active-filter {
             font-size: 14px;
-
             font-weight: 600;
-
-            color: #17191c;
+            color: #1d2b3a;
         }
 
         .active-filter span {
-            color: #555b62;
-
+            color: #8c7a5b;
             font-weight: 700;
         }
 
-
-        /* =====================================================
-           PRICE FILTER
-        ====================================================== */
-
         .price-filter {
             display: flex;
-
             align-items: center;
-
             gap: 8px;
         }
 
         .price-filter label {
             font-size: 12px;
-
             font-weight: 700;
-
-            color: #34383d;
-
+            color: #3e4656;
             white-space: nowrap;
         }
 
-        .price-select {
-            background: #f4f4f4;
-
-            border: 1px solid rgba(80, 84, 90, 0.28);
-
+        .price-filter select {
+            background: #f6f5f2;
+            border: 1px solid rgba(153, 154, 144, 0.30);
             border-radius: 8px;
-
             padding: 6px 12px;
-
             font-size: 13px;
-
             font-weight: 600;
-
-            color: #17191c;
-
+            color: #1d2b3a;
             outline: none;
         }
 
-        .price-select:focus {
-            border-color: #17191c;
-
+        .price-filter select:focus {
+            border-color: #1d2b3a;
             box-shadow: 0 0 0 2px rgba(29, 43, 58, 0.12);
         }
 
 
+        /* =====================================================
+           PRODUCTS MAIN
+        ====================================================== */
 
-        /* Compact price dropdown anchored to its trigger */
+        .products-main {
+            width: 100%;
+            padding: 16px 24px 0;
+            flex: 1;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 20px;
+        }
+
+
+        /* =====================================================
+           LOADING
+        ====================================================== */
+
+        .loading-box {
+            grid-column: 1 / -1;
+            text-align: center;
+            padding: 48px 20px;
+        }
+
+        .loading-box i {
+            font-size: 30px;
+            color: #1d2b3a;
+        }
+
+        .loading-box p {
+            font-size: 14px;
+            margin-top: 8px;
+            color: #6b7280;
+        }
+
+
+        /* =====================================================
+           PRODUCT CARD
+        ====================================================== */
+
+        .product-card {
+            cursor: pointer;
+            background: #ffffff;
+            border-radius: 16px;
+            border: 1px solid rgba(153, 154, 144, 0.25);
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition:
+                transform 0.3s ease,
+                box-shadow 0.3s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 16px 30px rgba(0, 0, 0, 0.13);
+        }
+
+
+        /* =====================================================
+           PRODUCT IMAGE
+        ====================================================== */
+
+        .product-image-box {
+            position: relative;
+            width: 100%;
+            height: 208px;
+            background: #f6f5f2;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 12px;
+        }
+
+        .product-image {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            transition: transform 0.5s ease;
+        }
+
+        .product-card:hover .product-image {
+            transform: scale(1.10);
+        }
+
+        .material-badge {
+            position: absolute;
+            top: 8px;
+            left: 8px;
+            background: #1d2b3a;
+            color: #ffffff;
+            font-size: 10px;
+            font-weight: 700;
+            padding: 4px 8px;
+            border-radius: 999px;
+            text-transform: uppercase;
+            z-index: 2;
+        }
+
+
+        /* =====================================================
+           PRODUCT BODY
+        ====================================================== */
+
+        .product-body {
+            padding: 16px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            flex: 1;
+        }
+
+        .product-title {
+            font-size: 16px;
+            line-height: 1.35;
+            font-weight: 700;
+            color: #1d2b3a;
+
+            display: -webkit-box;
+            -webkit-line-clamp: 1;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+
+            transition: color 0.3s ease;
+        }
+
+        .product-card:hover .product-title {
+            color: #8c7a5b;
+        }
+
+        .product-description {
+            font-size: 12px;
+            color: #6b7280;
+            margin-top: 3px;
+        }
+
+        .product-bottom {
+            margin-top: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+        }
+
+        .product-price {
+            font-size: 18px;
+            font-weight: 700;
+            color: #1d2b3a;
+            white-space: nowrap;
+        }
+
+        .details-btn {
+            background: #1d2b3a;
+            color: #ffffff;
+            border: none;
+            font-size: 12px;
+            font-weight: 600;
+            padding: 7px 10px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 5px;
+            transition: background 0.3s ease;
+        }
+
+        .details-btn:hover {
+            background: #8c7a5b;
+        }
+
+
+        /* =====================================================
+           EMPTY PRODUCTS
+        ====================================================== */
+
+        .empty-products {
+            grid-column: 1 / -1;
+            text-align: center;
+            padding: 48px 20px;
+            background: #ffffff;
+            border-radius: 16px;
+            border: 1px solid rgba(153, 154, 144, 0.20);
+        }
+
+        .empty-products i {
+            font-size: 40px;
+            color: #999a90;
+            margin-bottom: 8px;
+        }
+
+        .empty-products p:first-of-type {
+            font-size: 14px;
+            font-weight: 600;
+            color: #1d2b3a;
+        }
+
+        .empty-products p:last-of-type {
+            font-size: 12px;
+            color: #6b7280;
+            margin-top: 4px;
+        }
+
+
+        /* =====================================================
+           FOOTER
+        ====================================================== */
+
+        .site-footer {
+            width: 100%;
+            background: #3e4656;
+            color: #ffffff;
+            text-align: center;
+            padding: 16px;
+            font-size: 14px;
+            margin-top: 32px;
+        }
+
+        .site-footer span {
+            font-weight: 700;
+            color: #f6f5f2;
+        }
+
+
+        /* =====================================================
+           MOBILE
+        ====================================================== */
+
+        @media (max-width: 767px) {
+
+            .header-inner {
+                padding: 14px 16px;
+            }
+
+            .logo-main {
+                font-size: 23px;
+            }
+
+            .logo-subtitle {
+                font-size: 8px;
+                letter-spacing: 0.16em;
+            }
+
+            .main-site-link {
+                font-size: 11px;
+            }
+
+
+            .filter-section {
+                padding: 20px 12px 0;
+            }
+
+            .section-heading {
+                margin-bottom: 18px;
+            }
+
+            .section-heading h1 {
+                font-size: 25px;
+            }
+
+            .section-heading p {
+                font-size: 11px;
+            }
+
+
+            .category-scroll {
+                justify-content: flex-start;
+                gap: 10px;
+                padding-left: 2px;
+                padding-right: 2px;
+            }
+
+            .category-btn {
+                width: 72px;
+                min-height: 82px;
+                padding: 8px;
+                border-radius: 14px;
+            }
+
+            .category-image {
+                width: 48px;
+                height: 48px;
+            }
+
+            .category-name {
+                font-size: 10px;
+                margin-top: 5px;
+            }
+
+
+            .secondary-filter {
+                padding: 12px;
+                gap: 10px;
+            }
+
+            .active-filter {
+                width: 100%;
+                font-size: 11px;
+            }
+
+            .price-filter {
+                width: 100%;
+            }
+
+            .price-filter label {
+                font-size: 10px;
+            }
+
+            .price-filter select {
+                width: 100%;
+                font-size: 11px;
+                padding: 7px 8px;
+            }
+
+
+            .products-main {
+                padding: 12px 8px 0;
+            }
+
+            /*
+             * IMPORTANT:
+             * Mobile = exactly 3 cards per row
+             */
+            .products-grid {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+                gap: 8px;
+            }
+
+
+            .product-card {
+                border-radius: 10px;
+            }
+
+            .product-image-box {
+                height: 112px;
+                padding: 4px;
+            }
+
+            .material-badge {
+                top: 4px;
+                left: 4px;
+                font-size: 7px;
+                padding: 3px 5px;
+            }
+
+            .product-body {
+                padding: 6px;
+            }
+
+            .product-title {
+                font-size: 10px;
+            }
+
+            .product-description {
+                display: none;
+            }
+
+            .product-bottom {
+                margin-top: 6px;
+                display: flex;
+                flex-direction: column;
+                align-items: stretch;
+                gap: 5px;
+            }
+
+            .product-price {
+                font-size: 11px;
+            }
+
+            .details-btn {
+                width: 100%;
+                font-size: 9px;
+                padding: 5px 3px;
+                border-radius: 5px;
+            }
+
+            .details-btn i {
+                font-size: 7px;
+            }
+
+
+            .site-footer {
+                font-size: 11px;
+                padding: 13px 10px;
+                margin-top: 24px;
+            }
+        }
+
+
+        /* =====================================================
+           VERY SMALL MOBILE
+        ====================================================== */
+
+        @media (max-width: 360px) {
+
+            .logo-main {
+                font-size: 20px;
+            }
+
+            .main-site-link {
+                font-size: 10px;
+            }
+
+            .category-btn {
+                width: 68px;
+            }
+
+            .products-grid {
+                gap: 6px;
+            }
+
+            .product-image-box {
+                height: 100px;
+            }
+
+            .product-title {
+                font-size: 9px;
+            }
+
+            .product-price {
+                font-size: 10px;
+            }
+
+        }
+
+
+        /* =====================================================
+           TABLET
+        ====================================================== */
+
+        @media (min-width: 768px) and (max-width: 1100px) {
+
+            .products-grid {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+                gap: 14px;
+            }
+
+            .product-image-box {
+                height: 180px;
+            }
+
+        }
+
+    
+
+        /* =====================================================
+           PASHA FASHION — GRAYSCALE LUXURY THEME
+        ====================================================== */
+        :root {
+            --pf-white: #ffffff;
+            --pf-light: #f1f2f3;
+            --pf-mid: #d9dcdf;
+            --pf-gray: #777d84;
+            --pf-dark: #34383d;
+            --pf-black: #111315;
+        }
+
+        body {
+            background: var(--pf-light);
+            color: var(--pf-dark);
+        }
+
+        .top-header {
+            background: rgba(255, 255, 255, 0.94);
+            border-bottom-color: rgba(17, 19, 21, 0.12);
+        }
+
+        .logo-link,
+        .logo-main,
+        .main-site-link,
+        .section-heading h1,
+        .category-btn,
+        .category-name,
+        .active-filter,
+        .product-title,
+        .product-price {
+            color: var(--pf-black);
+        }
+
+        .logo-link:hover .logo-main,
+        .main-site-link:hover,
+        .product-card:hover .product-title {
+            color: var(--pf-gray);
+        }
+
+        .category-btn,
+        .secondary-filter,
+        .product-card,
+        .empty-products {
+            background: var(--pf-white);
+            border-color: rgba(17, 19, 21, 0.12);
+        }
+
+        .category-btn.active {
+            border-color: var(--pf-black);
+            box-shadow: 0 0 0 1px var(--pf-black), 0 8px 22px rgba(0, 0, 0, 0.10);
+        }
+
+        .category-btn:hover {
+            box-shadow: 0 10px 24px rgba(0, 0, 0, 0.11);
+        }
+
+        .price-filter select {
+            background: #f5f5f5;
+            color: var(--pf-black);
+            border-color: #c8cbd0;
+        }
+
+        .material-badge,
+        .details-btn {
+            background: var(--pf-dark);
+            color: var(--pf-white);
+        }
+
+        .details-btn:hover {
+            background: var(--pf-black);
+        }
+
+        .product-card {
+            position: relative;
+            border-radius: 16px;
+            box-shadow: 0 5px 16px rgba(0, 0, 0, 0.07);
+            transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-6px);
+            border-color: rgba(17, 19, 21, 0.28);
+            box-shadow: 0 18px 34px rgba(0, 0, 0, 0.15);
+        }
+
+        .product-image-box {
+            background: linear-gradient(145deg, #f5f6f7, #e7e9eb);
+        }
+
+        .stock-badge {
+            position: absolute;
+            right: 9px;
+            bottom: 9px;
+            z-index: 3;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 6px 9px;
+            border: 1px solid rgba(25, 135, 84, 0.22);
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.94);
+            color: #167447;
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.10);
+            font-size: 9px;
+            font-weight: 800;
+            letter-spacing: 0.04em;
+            backdrop-filter: blur(6px);
+        }
+
+        .stock-pulse {
+            position: relative;
+            width: 8px;
+            height: 8px;
+            flex: 0 0 8px;
+            border-radius: 50%;
+            background: #20b66b;
+            box-shadow: 0 0 0 0 rgba(32, 182, 107, 0.55);
+            animation: stockPulse 1.7s ease-out infinite;
+        }
+
+        @keyframes stockPulse {
+            0% { box-shadow: 0 0 0 0 rgba(32, 182, 107, 0.55); }
+            70% { box-shadow: 0 0 0 7px rgba(32, 182, 107, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(32, 182, 107, 0); }
+        }
+
+        .stock-badge.out-of-stock {
+            color: #b42318;
+            border-color: rgba(180, 35, 24, 0.22);
+        }
+
+        .stock-badge.out-of-stock .stock-pulse {
+            background: #d92d20;
+            animation: none;
+            box-shadow: 0 0 0 3px rgba(217, 45, 32, 0.12);
+        }
+
+        .site-footer {
+            background: var(--pf-black);
+            color: var(--pf-white);
+        }
+
+        .site-footer span {
+            color: #d9dcdf;
+        }
+
+        @media (max-width: 767px) {
+            /* Exactly two product cards per row on mobile. */
+            .products-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 10px;
+            }
+
+            .product-card {
+                border-radius: 12px;
+            }
+
+            .product-image-box {
+                height: 145px;
+                padding: 6px;
+            }
+
+            .product-body {
+                padding: 9px;
+            }
+
+            .product-title {
+                font-size: 11px;
+                line-height: 1.35;
+            }
+
+            .product-description {
+                display: none;
+            }
+
+            .product-bottom {
+                margin-top: 8px;
+                flex-direction: column;
+                align-items: stretch;
+                gap: 7px;
+            }
+
+            .product-price {
+                font-size: 13px;
+            }
+
+            .details-btn {
+                width: 100%;
+                font-size: 10px;
+                padding: 7px 4px;
+                border-radius: 7px;
+            }
+
+            .stock-badge {
+                right: 5px;
+                bottom: 5px;
+                gap: 4px;
+                padding: 4px 6px;
+                font-size: 7px;
+            }
+
+            .stock-pulse {
+                width: 6px;
+                height: 6px;
+                flex-basis: 6px;
+            }
+        }
+
+        @media (max-width: 360px) {
+            .products-grid { gap: 7px; }
+            .product-image-box { height: 125px; }
+            .product-body { padding: 7px; }
+            .product-price { font-size: 12px; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .stock-pulse { animation: none; }
+            .product-card, .product-image, .float-img { transition: none; animation: none; }
+        }
+
+    
+
+        /* Compact price dropdown — stays anchored to its filter button */
         .price-dropdown {
             position: relative;
             width: min(290px, 100%);
@@ -476,19 +1056,20 @@
 
         .price-dropdown-toggle {
             width: 100%;
-            min-height: 38px;
+            min-height: 40px;
             display: flex;
             align-items: center;
             justify-content: space-between;
             gap: 12px;
-            padding: 8px 12px;
-            border: 1px solid rgba(80, 84, 90, 0.28);
+            padding: 9px 12px;
+            border: 1px solid #c8cbd0;
             border-radius: 9px;
             background: #fff;
             color: #17191c;
             font-size: 12px;
             font-weight: 600;
             text-align: left;
+            cursor: pointer;
         }
 
         .price-dropdown-toggle i {
@@ -516,7 +1097,9 @@
             z-index: 100;
         }
 
-        .price-dropdown-menu[hidden] { display: none; }
+        .price-dropdown-menu[hidden] {
+            display: none;
+        }
 
         .price-option {
             display: block;
@@ -547,7 +1130,7 @@
             pointer-events: none;
         }
 
-        /* Animated silver-white glowing stroke around each complete product card */
+        /* Animated glowing stroke travelling around the full product card */
         @property --pf-card-angle {
             syntax: "<angle>";
             initial-value: 0deg;
@@ -559,11 +1142,6 @@
             isolation: isolate;
         }
 
-        .product-card > * {
-            position: relative;
-            z-index: 1;
-        }
-
         .product-card::after {
             content: "";
             position: absolute;
@@ -571,634 +1149,44 @@
             z-index: 6;
             padding: 2px;
             border-radius: inherit;
+            pointer-events: none;
             background: conic-gradient(
                 from var(--pf-card-angle),
                 transparent 0deg,
-                transparent 235deg,
-                #aeb5bd 270deg,
-                #ffffff 300deg,
-                #7e8791 325deg,
-                transparent 350deg,
+                rgba(255, 255, 255, 0.12) 45deg,
+                #9da3aa 85deg,
+                #ffffff 115deg,
+                #555c64 145deg,
+                transparent 190deg,
                 transparent 360deg
             );
-            -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            -webkit-mask:
+                linear-gradient(#fff 0 0) content-box,
+                linear-gradient(#fff 0 0);
             -webkit-mask-composite: xor;
             mask-composite: exclude;
-            pointer-events: none;
             animation: pfCardBorderSpin 4s linear infinite;
+            opacity: 0.9;
         }
 
         @keyframes pfCardBorderSpin {
             to { --pf-card-angle: 360deg; }
         }
 
+        @media (max-width: 767px) {
+            .price-dropdown {
+                width: 100%;
+            }
+
+            .price-dropdown-menu {
+                right: 0;
+                left: 0;
+                max-height: 220px;
+            }
+        }
+
         @media (prefers-reduced-motion: reduce) {
             .product-card::after { animation: none; }
-        }
-
-        /* =====================================================
-           PRODUCTS MAIN
-        ====================================================== */
-
-        .products-main {
-            width: 100%;
-
-            padding-top: 16px;
-            padding-bottom: 16px;
-
-            flex: 1;
-        }
-
-
-        /* =====================================================
-           PRODUCTS GRID
-        ====================================================== */
-
-        .products-grid {
-            display: grid;
-
-            grid-template-columns: repeat(4, minmax(0, 1fr));
-
-            gap: 20px;
-        }
-
-
-        /* =====================================================
-           LOADING
-        ====================================================== */
-
-        .loading-box {
-            grid-column: 1 / -1;
-
-            text-align: center;
-
-            padding: 48px 20px;
-        }
-
-        .loading-icon {
-            font-size: 30px;
-
-            color: #17191c;
-        }
-
-        .loading-text {
-            margin-top: 8px;
-
-            font-size: 14px;
-
-            color: #73777d;
-        }
-
-
-        /* =====================================================
-           PRODUCT CARD
-        ====================================================== */
-
-        .product-card {
-            cursor: pointer;
-
-            background: #ffffff;
-
-            border-radius: 16px;
-
-            border: 1px solid rgba(80, 84, 90, 0.22);
-
-            overflow: hidden;
-
-            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
-
-            display: flex;
-
-            flex-direction: column;
-
-            justify-content: space-between;
-
-            transition:
-                transform 0.3s ease,
-                box-shadow 0.3s ease;
-        }
-
-        .product-card:hover {
-            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.14);
-
-            transform: translateY(-4px);
-        }
-
-
-        /* =====================================================
-           PRODUCT IMAGE
-        ====================================================== */
-
-        .product-image-container {
-            position: relative;
-
-            width: 100%;
-
-            height: 208px;
-
-            background: #f4f4f4;
-
-            overflow: hidden;
-
-            display: flex;
-
-            align-items: center;
-            justify-content: center;
-
-            padding: 12px;
-        }
-
-        .product-image {
-            width: 100%;
-            height: 100%;
-
-            object-fit: contain;
-
-            transition: transform 0.5s ease;
-        }
-
-        .product-card:hover .product-image {
-            transform: scale(1.10);
-        }
-
-
-        /* =====================================================
-           MATERIAL BADGE
-        ====================================================== */
-
-        .material-badge {
-            position: absolute;
-
-            top: 8px;
-            left: 8px;
-
-            background: #17191c;
-
-            color: #ffffff;
-
-            font-size: 10px;
-
-            font-weight: 700;
-
-            padding: 3px 7px;
-
-            border-radius: 999px;
-
-            text-transform: uppercase;
-        }
-
-
-
-        .stock-indicator {
-            position: absolute;
-            right: 8px;
-            top: 8px;
-            z-index: 3;
-            display: inline-flex;
-            align-items: center;
-            gap: 5px;
-            padding: 5px 7px;
-            border-radius: 999px;
-            background: rgba(255, 255, 255, 0.94);
-            color: #34383d;
-            font-size: 9px;
-            font-weight: 800;
-            letter-spacing: 0.03em;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.10);
-        }
-
-        .stock-indicator-dot {
-            width: 6px;
-            height: 6px;
-            border-radius: 50%;
-            background: #3a9b68;
-            box-shadow: 0 0 0 0 rgba(58,155,104,0.55);
-            animation: stockPulse 1.6s ease-out infinite;
-        }
-
-        .stock-indicator.out-of-stock .stock-indicator-dot {
-            background: #d34b4b;
-            animation: none;
-            box-shadow: none;
-        }
-
-        @keyframes stockPulse {
-            0% { box-shadow: 0 0 0 0 rgba(58,155,104,0.55); }
-            70% { box-shadow: 0 0 0 6px rgba(58,155,104,0); }
-            100% { box-shadow: 0 0 0 0 rgba(58,155,104,0); }
-        }
-
-        /* =====================================================
-           PRODUCT BODY
-        ====================================================== */
-
-        .product-body {
-            padding: 16px;
-
-            flex: 1;
-
-            display: flex;
-
-            flex-direction: column;
-
-            justify-content: space-between;
-        }
-
-        .product-title {
-            font-size: 16px;
-
-            font-weight: 700;
-
-            color: #17191c;
-
-            line-height: 1.4;
-
-            white-space: nowrap;
-
-            overflow: hidden;
-
-            text-overflow: ellipsis;
-
-            transition: color 0.3s ease;
-        }
-
-        .product-card:hover .product-title {
-            color: #555b62;
-        }
-
-        .product-description {
-            margin-top: 2px;
-
-            font-size: 12px;
-
-            color: #73777d;
-        }
-
-
-        /* =====================================================
-           PRODUCT BOTTOM
-        ====================================================== */
-
-        .product-bottom {
-            margin-top: 12px;
-
-            display: flex;
-
-            align-items: center;
-
-            justify-content: space-between;
-
-            gap: 8px;
-        }
-
-        .product-price {
-            font-size: 18px;
-
-            font-weight: 700;
-
-            color: #17191c;
-        }
-
-        .details-button {
-            border: none;
-
-            background: #17191c;
-
-            color: #ffffff;
-
-            font-size: 12px;
-
-            font-weight: 600;
-
-            padding: 6px 10px;
-
-            border-radius: 8px;
-
-            display: flex;
-
-            align-items: center;
-
-            justify-content: center;
-
-            gap: 4px;
-
-            transition: background 0.3s ease;
-        }
-
-        .product-card:hover .details-button {
-            background: #555b62;
-        }
-
-
-        /* =====================================================
-           EMPTY PRODUCTS MESSAGE
-        ====================================================== */
-
-        .empty-products {
-            grid-column: 1 / -1;
-
-            text-align: center;
-
-            padding: 48px 20px;
-
-            background: #ffffff;
-
-            border-radius: 16px;
-
-            border: 1px solid rgba(80, 84, 90, 0.18);
-        }
-
-        .empty-products i {
-            font-size: 40px;
-
-            color: #999a90;
-
-            margin-bottom: 8px;
-        }
-
-        .empty-title {
-            font-size: 14px;
-
-            font-weight: 600;
-
-            color: #17191c;
-        }
-
-        .empty-subtitle {
-            margin-top: 4px;
-
-            font-size: 12px;
-
-            color: #73777d;
-        }
-
-
-        /* =====================================================
-           FOOTER
-        ====================================================== */
-
-        .footer {
-            width: 100%;
-
-            background: #34383d;
-
-            color: #ffffff;
-
-            text-align: center;
-
-            padding: 16px;
-
-            font-size: 14px;
-
-            margin-top: 32px;
-        }
-
-        .footer strong {
-            color: #f4f4f4;
-        }
-
-
-        /* =====================================================
-           TABLET
-        ====================================================== */
-
-        @media (max-width: 900px) {
-
-            .products-grid {
-                grid-template-columns: repeat(2, minmax(0, 1fr));
-
-                gap: 12px;
-            }
-
-            .page-title {
-                font-size: 32px;
-            }
-
-            .category-scroll {
-                justify-content: flex-start;
-            }
-
-        }
-
-
-        /* =====================================================
-           MOBILE
-        ====================================================== */
-
-        @media (max-width: 640px) {
-
-            .header-container {
-                padding: 14px 16px;
-            }
-
-            .logo-main {
-                font-size: 22px;
-            }
-
-            .logo-subtitle {
-                font-size: 9px;
-            }
-
-            .main-site-link {
-                font-size: 12px;
-            }
-
-            .page-container {
-                padding-left: 12px;
-                padding-right: 12px;
-            }
-
-            .filter-section {
-                padding-top: 20px;
-                padding-bottom: 16px;
-            }
-
-            .page-title {
-                font-size: 24px;
-            }
-
-            .page-subtitle {
-                font-size: 12px;
-            }
-
-            .category-scroll {
-                justify-content: flex-start;
-
-                gap: 12px;
-
-                padding-bottom: 14px;
-            }
-
-            .category-btn {
-                width: 72px;
-
-                min-height: 82px;
-
-                padding: 8px;
-
-                border-radius: 16px;
-            }
-
-            .category-image-wrapper {
-                width: 48px;
-                height: 48px;
-            }
-
-            .category-label {
-                font-size: 10px;
-
-                margin-top: 6px;
-            }
-
-            .secondary-filter {
-                padding: 12px;
-
-                align-items: stretch;
-            }
-
-            .active-filter {
-                width: 100%;
-
-                font-size: 12px;
-            }
-
-            .price-filter {
-                width: 100%;
-            }
-
-            .price-filter label {
-                font-size: 11px;
-            }
-
-            .price-dropdown {
-                flex: 1;
-                width: 100%;
-                min-width: 0;
-            }
-
-            .price-dropdown-toggle {
-                min-height: 36px;
-                font-size: 11px;
-                padding: 7px 9px;
-            }
-
-            .price-option {
-                font-size: 11px;
-                padding: 9px;
-            }
-
-            .products-main {
-                padding-left: 8px;
-                padding-right: 8px;
-            }
-
-            .products-grid {
-                grid-template-columns: repeat(2, minmax(0, 1fr));
-
-                gap: 8px;
-            }
-
-            .product-card {
-                border-radius: 12px;
-            }
-
-            .product-image-container {
-                height: 112px;
-
-                padding: 4px;
-            }
-
-            .material-badge {
-                top: 4px;
-                left: 4px;
-                font-size: 8px;
-                padding: 2px 5px;
-            }
-
-            .stock-indicator {
-                top: 4px;
-                right: 4px;
-                font-size: 7px;
-                padding: 3px 5px;
-                gap: 3px;
-            }
-
-            .stock-indicator-dot {
-                width: 5px;
-                height: 5px;
-            }
-
-            .product-body {
-                padding: 6px;
-            }
-
-            .product-title {
-                font-size: 10px;
-            }
-
-            .product-description {
-                display: none;
-            }
-
-            .product-bottom {
-                margin-top: 6px;
-
-                flex-direction: column;
-
-                align-items: stretch;
-
-                gap: 4px;
-            }
-
-            .product-price {
-                font-size: 11px;
-            }
-
-            .details-button {
-                width: 100%;
-
-                font-size: 9px;
-
-                padding: 4px 5px;
-
-                border-radius: 5px;
-            }
-
-            .footer {
-                font-size: 12px;
-
-                padding: 14px;
-            }
-
-        }
-
-
-        /* =====================================================
-           VERY SMALL MOBILE
-        ====================================================== */
-
-        @media (max-width: 380px) {
-
-            .logo-main {
-                font-size: 19px;
-            }
-
-            .main-site-link {
-                font-size: 10px;
-            }
-
-            .category-btn {
-                width: 68px;
-            }
-
-            .products-grid {
-                gap: 6px;
-            }
-
-            .product-image-container {
-                height: 100px;
-            }
-
         }
 
     </style>
@@ -1207,62 +1195,69 @@
 
 <body>
 
-    <!-- =====================================================
-         TOP BAR
-    ====================================================== -->
 
-    <header class="top-header">
+   <!-- =====================================================
+        TOP BAR / NAVIGATION
+====================================================== -->
 
-        <div class="header-container">
+<header class="top-header">
 
-            <!-- LOGO -->
-            <a href="/" class="logo-wrapper">
+    <div class="header-inner">
 
-                <span class="logo-main">
-                    PASHA FASHION
-                </span>
+        <!-- TEXT LOGO -->
 
-                <span class="logo-subtitle">
-                    Luxury Timepieces
+        <a href="/" class="logo-link">
+
+            <span class="logo-main">
+                PASHA FASHION
+            </span>
+
+            <span class="logo-subtitle">
+                Luxury Timepieces
+            </span>
+
+        </a>
+
+
+        <!-- MAIN SITE -->
+
+        <div>
+
+            <a href="/" class="main-site-link">
+
+                <i class="fa-solid fa-arrow-left"></i>
+
+                <span>
+                    Main Site
                 </span>
 
             </a>
 
-
-            <!-- MAIN SITE -->
-            <div>
-
-                <a href="/" class="main-site-link">
-
-                    <i class="fa-solid fa-arrow-left"></i>
-
-                    Main Site
-
-                </a>
-
-            </div>
-
         </div>
 
-    </header>
+    </div>
+
+</header>
 
 
 
     <!-- =====================================================
-         FILTER SECTION
+         SECTION 1
+         CATEGORY + PRICE FILTERS
     ====================================================== -->
 
-    <section class="filter-section page-container">
+    <section class="filter-section site-container">
 
-        <!-- PAGE TITLE -->
 
-        <div class="page-title-box">
+        <!-- PAGE HEADING -->
 
-            <h1 class="page-title">
+        <div class="section-heading">
+
+            <h1>
                 Women's Exclusive Collection
             </h1>
 
-            <p class="page-subtitle">
+            <p>
                 Tap watch icons to filter by material type
             </p>
 
@@ -1271,153 +1266,58 @@
 
 
         <!-- =================================================
-             MATERIAL CATEGORY FILTERS
+             MATERIAL CATEGORY BUTTONS
         ================================================== -->
 
         <div class="category-scroll">
 
-
-            <!-- ALL -->
-
-            <button
-                onclick="filterMaterial('ALL')"
-                class="category-btn active"
-                data-material="ALL"
-            >
-
-                <div class="category-image-wrapper">
-
-                    <img
-                        src="images/icon/icon1.png"
-                        alt="All Material"
-                        class="category-image float-img"
-                    >
-
+            <button onclick="filterMaterial('ALL')" class="category-btn active" data-material="ALL">
+                <div class="category-image">
+                    <img src="https://pngimg.com/uploads/watches/watches_PNG101455.png" alt="All Material" class="float-img">
                 </div>
-
-                <span class="category-label">
-                    All Material
-                </span>
-
+                <span class="category-name">All Material</span>
             </button>
 
-
-
-            <!-- METAL -->
-
-            <button
-                onclick="filterMaterial('METAL')"
-                class="category-btn"
-                data-material="METAL"
-            >
-
-                <div class="category-image-wrapper">
-
-                    <img
-                        src="images/icon/icon2.png"
-                        alt="Metal Watch"
-                        class="category-image float-img float-delay-1"
-                    >
-
+            <button onclick="filterMaterial('METAL')" class="category-btn" data-material="METAL">
+                <div class="category-image">
+                    <img src="https://pngimg.com/uploads/watches/watches_PNG9864.png" alt="Metal Watch" class="float-img float-delay-1">
                 </div>
-
-                <span class="category-label">
-                    Metal
-                </span>
-
+                <span class="category-name">Metal</span>
             </button>
 
-
-
-            <!-- LEATHER -->
-
-            <button
-                onclick="filterMaterial('LEATHER')"
-                class="category-btn"
-                data-material="LEATHER"
-            >
-
-                <div class="category-image-wrapper">
-
-                    <img
-                        src="images/icon/icon3.png"
-                        alt="Leather Watch"
-                        class="category-image float-img float-delay-2"
-                    >
-
+            <button onclick="filterMaterial('LEATHER')" class="category-btn" data-material="LEATHER">
+                <div class="category-image">
+                    <img src="https://pngimg.com/uploads/watches/watches_PNG9859.png" alt="Leather Watch" class="float-img float-delay-2">
                 </div>
-
-                <span class="category-label">
-                    Leather
-                </span>
-
+                <span class="category-name">Leather</span>
             </button>
 
-
-
-            <!-- SILICONE -->
-
-            <button
-                onclick="filterMaterial('SILICONE')"
-                class="category-btn"
-                data-material="SILICONE"
-            >
-
-                <div class="category-image-wrapper">
-
-                    <img
-                        src="images/icon/icon4.png"
-                        alt="Silicone Watch"
-                        class="category-image float-img float-delay-3"
-                    >
-
+            <button onclick="filterMaterial('SILICONE')" class="category-btn" data-material="SILICONE">
+                <div class="category-image">
+                    <img src="https://pngimg.com/uploads/watches/watches_PNG101438.png" alt="Silicone Watch" class="float-img float-delay-3">
                 </div>
-
-                <span class="category-label">
-                    Silicone
-                </span>
-
+                <span class="category-name">Silicone</span>
             </button>
 
-
-
-            <!-- MESH -->
-
-            <button
-                onclick="filterMaterial('MESH')"
-                class="category-btn"
-                data-material="MESH"
-            >
-
-                <div class="category-image-wrapper">
-
-                    <img
-                        src="images/icon/icon5.png"
-                        alt="Mesh Watch"
-                        class="category-image float-img float-delay-4"
-                    >
-
+            <button onclick="filterMaterial('MESH')" class="category-btn" data-material="MESH">
+                <div class="category-image">
+                    <img src="https://pngimg.com/uploads/watches/watches_PNG101442.png" alt="Mesh Watch" class="float-img float-delay-4">
                 </div>
-
-                <span class="category-label">
-                    Mesh
-                </span>
-
+                <span class="category-name">Mesh</span>
             </button>
-
 
         </div>
 
 
 
         <!-- =================================================
-             PRICE FILTER
+             SECONDARY PRICE FILTER
         ================================================== -->
 
         <div class="secondary-filter">
 
 
-            <!-- ACTIVE MATERIAL -->
+            <!-- ACTIVE FILTER -->
 
             <div class="active-filter">
 
@@ -1430,22 +1330,30 @@
             </div>
 
 
-            <!-- PRICE -->
+
+            <!-- PRICE FILTER -->
 
             <div class="price-filter">
 
-                <label for="priceSort">
+                <label id="priceFilterLabel">
                     Price Filter:
                 </label>
 
+                <!-- Compact custom dropdown; options open below the button -->
                 <div class="price-dropdown" id="priceDropdown">
-                    <button type="button" class="price-dropdown-toggle" id="priceDropdownToggle"
-                            aria-haspopup="true" aria-expanded="false">
-                        <span id="priceDropdownLabel">All Prices (Rs. 1,500 - 15,000)</span>
+
+                    <button
+                        type="button"
+                        class="price-dropdown-toggle"
+                        id="priceDropdownToggle"
+                        aria-haspopup="listbox"
+                        aria-expanded="false"
+                    >
+                        <span id="priceSortLabel">All Prices (Rs. 1,500 - 15,000)</span>
                         <i class="fa-solid fa-chevron-down"></i>
                     </button>
 
-                    <div class="price-dropdown-menu" id="priceDropdownMenu" hidden>
+                    <div class="price-dropdown-menu" id="priceDropdownMenu" role="listbox" hidden>
                         <button type="button" class="price-option active" data-value="ALL">All Prices (Rs. 1,500 - 15,000)</button>
                         <button type="button" class="price-option" data-value="LOW_HIGH">Price: Low to High</button>
                         <button type="button" class="price-option" data-value="HIGH_LOW">Price: High to Low</button>
@@ -1454,6 +1362,7 @@
                         <button type="button" class="price-option" data-value="ABOVE_7000">Above Rs. 7,000</button>
                     </div>
 
+                    <!-- Kept for existing filter logic compatibility -->
                     <select id="priceSort" aria-hidden="true" tabindex="-1">
                         <option value="ALL">All Prices (Rs. 1,500 - 15,000)</option>
                         <option value="LOW_HIGH">Price: Low to High</option>
@@ -1462,6 +1371,7 @@
                         <option value="3000_7000">Rs. 3,000 - Rs. 7,000</option>
                         <option value="ABOVE_7000">Above Rs. 7,000</option>
                     </select>
+
                 </div>
 
             </div>
@@ -1473,27 +1383,28 @@
 
 
     <!-- =====================================================
-         PRODUCTS SECTION
+         SECTION 2
+         PRODUCTS
     ====================================================== -->
 
-    <main class="products-main page-container">
+    <main class="products-main site-container">
 
-
-        <!-- PRODUCTS GRID -->
 
         <div id="productsGrid" class="products-grid">
+
 
             <!-- LOADING -->
 
             <div class="loading-box">
 
-                <i class="fa-solid fa-spinner fa-spin loading-icon"></i>
+                <i class="fa-solid fa-spinner fa-spin"></i>
 
-                <p class="loading-text">
+                <p>
                     Loading Women's Collection...
                 </p>
 
             </div>
+
 
         </div>
 
@@ -1505,740 +1416,809 @@
          FOOTER
     ====================================================== -->
 
-    <footer class="footer">
+    <footer class="site-footer">
 
         <p>
+
             Web Created By
-            <strong>@Amin Bolani</strong>
+
+            <span>
+                @Amin Bolani
+            </span>
+
         </p>
 
     </footer>
 
 
 
-<script>
+    <!-- =====================================================
+         JAVASCRIPT
+         BACKEND + FILTER + PRODUCT RENDER
+    ====================================================== -->
 
-/* =====================================================
-   WOMEN COLLECTION JAVASCRIPT
-   =====================================================
-
-   DATABASE CATEGORY:
-   women
-
-   DATABASE MATERIAL VALUES:
-   Stainless Steel
-   Leather Strap
-   Silicone / Rubber
-   Chain / Mesh
-
-   IMPORTANT:
-   UI buttons ke names alag hain:
-   METAL
-   LEATHER
-   SILICONE
-   MESH
-
-   Is script mein UI ko database material se properly
-   connect kiya gaya hai.
-===================================================== */
+    <script>
 
 
-/* =====================================================
-   1. GLOBAL VARIABLES
-===================================================== */
+        /* =====================================================
+           GLOBAL VARIABLES
+        ====================================================== */
 
-let allProducts = [];
+        let allProducts = [];
 
-let currentMaterial = 'ALL';
+        let currentMaterial = 'ALL';
 
 
 
-/* =====================================================
-   2. MATERIAL MAPPING
-===================================================== */
+        /* =====================================================
+           BACKEND URL
+        ====================================================== */
 
-/*
-   Left side:
-   HTML button ka data-material
-
-   Right side:
-   Database mein actual material
-*/
-
-const materialMap = {
-
-    ALL: 'ALL',
-
-    METAL: 'Stainless Steel',
-
-    LEATHER: 'Leather Strap',
-
-    SILICONE: 'Silicone / Rubber',
-
-    MESH: 'Chain / Mesh'
-
-};
+        const API_BASE_URL =
+            'https://watches-backend-cyan.vercel.app';
 
 
 
-/* =====================================================
-   3. FETCH WOMEN PRODUCTS
-===================================================== */
+        /* =====================================================
+           FETCH WOMEN PRODUCTS
+        ====================================================== */
 
-async function fetchWomenProducts() {
+        async function fetchWomenProducts() {
 
-    try {
-
-        const response = await fetch(
-            'https://watches-backend-cyan.vercel.app/api/products?category=women'
-        );
+            try {
 
 
-        if (!response.ok) {
+                const response = await fetch(
+                    `${API_BASE_URL}/api/products?category=women`
+                );
 
-            throw new Error(
-                `API Error: ${response.status}`
-            );
+
+                if (!response.ok) {
+
+                    throw new Error(
+                        'API error'
+                    );
+
+                }
+
+
+                allProducts =
+                    await response.json();
+
+
+                console.log(
+                    'Women Products Loaded:',
+                    allProducts
+                );
+
+
+                applyFilters();
+
+
+            } catch (error) {
+
+                console.error(
+                    'Women products fetch error:',
+                    error
+                );
+
+                // Do not display sample/fake products when the backend is unavailable.
+                allProducts = [];
+                applyFilters();
+            }
 
         }
 
 
-        allProducts = await response.json();
+
+        /* =====================================================
+           MATERIAL FILTER
+        ====================================================== */
+
+        function filterMaterial(materialType) {
 
 
-        console.log(
-            'Women products loaded:',
-            allProducts
-        );
-
-
-        /*
-         * Products load hone ke baad
-         * default ALL material show hoga.
-         */
-
-        applyFilters();
-
-
-    } catch (error) {
-
-        console.error(
-            'Women products fetch error:',
-            error
-        );
-
-
-        /*
-         * Backend error hone par
-         * fake products show nahi karenge.
-         */
-
-        allProducts = [];
-
-        applyFilters();
-
-    }
-
-}
+            currentMaterial =
+                materialType;
 
 
 
-/* =====================================================
-   4. MATERIAL FILTER
-===================================================== */
+            /*
+             * ACTIVE BUTTON
+             */
 
-function filterMaterial(materialType) {
-
-    /*
-     * Example:
-
-     * METAL
-     * ↓
-     * Stainless Steel
-
-     * LEATHER
-     * ↓
-     * Leather Strap
-     */
-
-    currentMaterial = materialType;
+            document
+                .querySelectorAll('.category-btn')
+                .forEach(btn => {
 
 
-    /*
-     * UPDATE ACTIVE BUTTON
-     */
+                    if (
+                        btn.getAttribute(
+                            'data-material'
+                        ) === materialType
+                    ) {
 
-    document
-        .querySelectorAll('.category-btn')
-        .forEach(btn => {
+                        btn.classList.add(
+                            'active'
+                        );
+
+                    } else {
+
+                        btn.classList.remove(
+                            'active'
+                        );
+
+                    }
+
+                });
+
+
+
+            /*
+             * UPDATE LABEL
+             */
+
+            document
+                .getElementById(
+                    'activeFilterLabel'
+                )
+                .innerText =
+                materialType === 'ALL'
+                    ? 'ALL WOMEN WATCHES'
+                    : materialType + ' WOMEN WATCHES';
+
+
+
+            /*
+             * APPLY FILTER
+             */
+
+            applyFilters();
+
+        }
+
+
+
+        /* =====================================================
+           MATERIAL MATCH FUNCTION
+        ====================================================== */
+
+        function materialMatches(
+            productMaterial,
+            selectedMaterial
+        ) {
+
 
             if (
-                btn.getAttribute('data-material') ===
-                materialType
+                !productMaterial ||
+                selectedMaterial === 'ALL'
             ) {
 
-                btn.classList.add('active');
-
-            } else {
-
-                btn.classList.remove('active');
+                return true;
 
             }
 
-        });
+
+            const material =
+                productMaterial
+                    .toString()
+                    .toLowerCase()
+                    .trim();
 
 
 
-    /*
-     * UPDATE ACTIVE FILTER LABEL
-     */
+            /*
+             * METAL
+             *
+             * Backend:
+             * Stainless Steel
+             */
 
-    const activeFilterLabel =
-        document.getElementById(
-            'activeFilterLabel'
-        );
-
-
-    if (activeFilterLabel) {
-
-        const labels = {
-
-            ALL:
-                'ALL WOMEN WATCHES',
-
-            METAL:
-                'STAINLESS STEEL WATCHES',
-
-            LEATHER:
-                'LEATHER STRAP WATCHES',
-
-            SILICONE:
-                'SILICONE / RUBBER WATCHES',
-
-            MESH:
-                'CHAIN / MESH WATCHES'
-
-        };
-
-
-        activeFilterLabel.innerText =
-            labels[materialType] ||
-            'ALL WOMEN WATCHES';
-
-    }
-
-
-    /*
-     * APPLY FILTER
-     */
-
-    applyFilters();
-
-}
-
-
-
-/* =====================================================
-   5. APPLY FILTERS
-===================================================== */
-
-function applyFilters() {
-
-    /*
-     * Start with all women products
-     */
-
-    let filtered = [
-        ...allProducts
-    ];
-
-
-
-    /* =================================================
-       MATERIAL FILTER
-    ================================================== */
-
-    if (currentMaterial !== 'ALL') {
-
-
-        /*
-         * UI material ko database material mein convert
-         */
-
-        const databaseMaterial =
-            materialMap[currentMaterial];
-
-
-        console.log(
-            'Selected UI Material:',
-            currentMaterial
-        );
-
-
-        console.log(
-            'Database Material:',
-            databaseMaterial
-        );
-
-
-        /*
-         * Database material ke against filter
-         */
-
-        filtered =
-            filtered.filter(product => {
-
-
-                const productMaterial =
-                    String(
-                        product.material || ''
-                    )
-                    .trim()
-                    .toLowerCase();
-
-
-                const requiredMaterial =
-                    String(
-                        databaseMaterial || ''
-                    )
-                    .trim()
-                    .toLowerCase();
-
+            if (
+                selectedMaterial === 'METAL'
+            ) {
 
                 return (
-                    productMaterial ===
-                    requiredMaterial
+                    material.includes(
+                        'stainless'
+                    ) ||
+                    material.includes(
+                        'steel'
+                    )
                 );
 
-            });
-
-    }
+            }
 
 
 
-    /* =================================================
-       PRICE FILTER
-    ================================================== */
+            /*
+             * LEATHER
+             */
 
-    const priceSort =
-        document.getElementById(
-            'priceSort'
-        );
+            if (
+                selectedMaterial === 'LEATHER'
+            ) {
 
+                return material.includes(
+                    'leather'
+                );
 
-    const priceVal =
-        priceSort
-            ? priceSort.value
-            : 'ALL';
-
-
-
-    /* =================================================
-       LOW TO HIGH
-    ================================================== */
-
-    if (priceVal === 'LOW_HIGH') {
-
-        filtered.sort(
-            (a, b) =>
-                Number(a.price || 0) -
-                Number(b.price || 0)
-        );
-
-    }
+            }
 
 
 
-    /* =================================================
-       HIGH TO LOW
-    ================================================== */
+            /*
+             * SILICONE
+             */
 
-    else if (priceVal === 'HIGH_LOW') {
+            if (
+                selectedMaterial === 'SILICONE'
+            ) {
 
-        filtered.sort(
-            (a, b) =>
-                Number(b.price || 0) -
-                Number(a.price || 0)
-        );
+                return (
+                    material.includes(
+                        'silicone'
+                    ) ||
+                    material.includes(
+                        'rubber'
+                    )
+                );
 
-    }
-
-
-
-    /* =================================================
-       UNDER 3000
-    ================================================== */
-
-    else if (priceVal === 'UNDER_3000') {
-
-        filtered =
-            filtered.filter(product =>
-                Number(product.price || 0) <= 3000
-            );
-
-    }
+            }
 
 
 
-    /* =================================================
-       3000 - 7000
-    ================================================== */
+            /*
+             * MESH
+             */
 
-    else if (priceVal === '3000_7000') {
+            if (
+                selectedMaterial === 'MESH'
+            ) {
 
-        filtered =
-            filtered.filter(product => {
+                return (
+                    material.includes(
+                        'mesh'
+                    ) ||
+                    material.includes(
+                        'chain'
+                    )
+                );
 
-                const price =
-                    Number(
-                        product.price || 0
+            }
+
+
+            return false;
+
+        }
+
+
+
+        /* =====================================================
+           APPLY ALL FILTERS
+        ====================================================== */
+
+        function applyFilters() {
+
+
+            /*
+             * COPY PRODUCTS
+             */
+
+            let filtered =
+                [...allProducts];
+
+
+
+            /*
+             * MATERIAL
+             */
+
+            if (
+                currentMaterial !== 'ALL'
+            ) {
+
+                filtered =
+                    filtered.filter(
+                        product =>
+                            materialMatches(
+                                product.material,
+                                currentMaterial
+                            )
                     );
 
+            }
 
-                return (
-                    price >= 3000 &&
-                    price <= 7000
+
+
+            /*
+             * PRICE
+             */
+
+            const priceVal =
+                document.getElementById(
+                    'priceSort'
+                ).value;
+
+
+
+            /*
+             * LOW TO HIGH
+             */
+
+            if (
+                priceVal === 'LOW_HIGH'
+            ) {
+
+                filtered.sort(
+                    (a, b) =>
+                        Number(a.price) -
+                        Number(b.price)
                 );
 
-            });
+            }
 
-    }
 
 
+            /*
+             * HIGH TO LOW
+             */
 
-    /* =================================================
-       ABOVE 7000
-    ================================================== */
+            else if (
+                priceVal === 'HIGH_LOW'
+            ) {
 
-    else if (priceVal === 'ABOVE_7000') {
+                filtered.sort(
+                    (a, b) =>
+                        Number(b.price) -
+                        Number(a.price)
+                );
 
-        filtered =
-            filtered.filter(product =>
-                Number(product.price || 0) > 7000
-            );
+            }
 
-    }
 
 
+            /*
+             * UNDER 3000
+             */
 
-    /* =================================================
-       RENDER
-    ================================================== */
+            else if (
+                priceVal === 'UNDER_3000'
+            ) {
 
-    renderProducts(filtered);
+                filtered =
+                    filtered.filter(
+                        product =>
+                            Number(product.price) <= 3000
+                    );
 
-}
+            }
 
 
 
-/* =====================================================
-   6. RENDER PRODUCTS
-===================================================== */
+            /*
+             * 3000 - 7000
+             */
 
-function renderProducts(products) {
+            else if (
+                priceVal === '3000_7000'
+            ) {
 
-    const grid =
-        document.getElementById(
-            'productsGrid'
-        );
+                filtered =
+                    filtered.filter(
+                        product =>
+                            Number(product.price) >= 3000 &&
+                            Number(product.price) <= 7000
+                    );
 
+            }
 
-    /*
-     * Safety check
-     */
 
-    if (!grid) {
 
-        console.error(
-            'productsGrid not found in women.html'
-        );
+            /*
+             * ABOVE 7000
+             */
 
-        return;
+            else if (
+                priceVal === 'ABOVE_7000'
+            ) {
 
-    }
+                filtered =
+                    filtered.filter(
+                        product =>
+                            Number(product.price) > 7000
+                    );
 
+            }
 
 
-    /* =================================================
-       NO PRODUCTS
-    ================================================== */
 
-    if (products.length === 0) {
+            /*
+             * RENDER
+             */
 
-        grid.innerHTML = `
+            renderProducts(filtered);
 
-            <div class="empty-products">
+        }
 
-                <i class="fa-solid fa-box-open"></i>
 
-                <p class="empty-title">
-                    Is category mein koi watch maujood nahi hai.
-                </p>
 
-                <p class="empty-subtitle">
-                    Dusri category ya price filter check karein.
-                </p>
+        /* =====================================================
+           ESCAPE HTML
+           Security ke liye
+        ====================================================== */
 
-            </div>
+        function escapeHTML(value) {
 
-        `;
+            if (value === null || value === undefined) {
+                return '';
+            }
 
-        return;
+            return String(value)
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#039;');
 
-    }
+        }
 
 
 
-    /* =================================================
-       PRODUCT CARDS
-    ================================================== */
+        /* =====================================================
+           MATERIAL DISPLAY NAME
+        ====================================================== */
 
-    grid.innerHTML = products.map(product => {
+        function getMaterialName(material) {
 
 
-        /*
-         * PRODUCT IMAGE
-         */
+            if (!material) {
 
-        const image =
-            product.images &&
-            product.images.length > 0
+                return '';
 
-                ? product.images[0]
+            }
 
-                : 'images/placeholder.jpg';
 
+            const value =
+                material.toLowerCase();
 
 
-        /*
-         * PRODUCT PRICE
-         */
 
-        const price =
-            Number(
-                product.price || 0
-            )
-            .toLocaleString();
+            if (
+                value.includes(
+                    'stainless'
+                ) ||
+                value.includes(
+                    'steel'
+                )
+            ) {
 
+                return 'METAL';
 
+            }
 
-        /*
-         * PRODUCT MATERIAL
-         */
 
-        const material =
-            product.material ||
-            'Women Watch';
+            if (
+                value.includes(
+                    'leather'
+                )
+            ) {
 
+                return 'LEATHER';
 
+            }
 
-        /*
-         * PRODUCT DESCRIPTION
-         */
 
-        const description =
-            product.description ||
-            'Premium Quality Women Watch';
+            if (
+                value.includes(
+                    'silicone'
+                ) ||
+                value.includes(
+                    'rubber'
+                )
+            ) {
 
-        // Show stock status only when the backend provides a recognizable stock field.
-        const stockValue = product.stock ?? product.stockQuantity ?? product.quantity;
-        const hasStockValue = stockValue !== undefined && stockValue !== null;
-        const isInStock = product.inStock === true || product.isAvailable === true ||
-            (hasStockValue && Number(stockValue) > 0);
-        const hasExplicitOutOfStock = product.inStock === false || product.isAvailable === false ||
-            (hasStockValue && Number(stockValue) <= 0);
-        const stockBadge = (isInStock || hasExplicitOutOfStock)
-            ? `<span class="stock-indicator ${isInStock ? 'in-stock' : 'out-of-stock'}">
-                    <span class="stock-indicator-dot"></span>
-                    ${isInStock ? 'IN STOCK' : 'OUT OF STOCK'}
-               </span>`
-            : '';
+                return 'SILICONE';
 
+            }
 
 
-        return `
+            if (
+                value.includes(
+                    'mesh'
+                ) ||
+                value.includes(
+                    'chain'
+                )
+            ) {
 
-            <div
-                onclick="goToDetail('${product._id}')"
-                class="product-card"
-            >
+                return 'MESH';
 
+            }
 
-                <!-- PRODUCT IMAGE -->
 
-                <div class="product-image-container">
+            return material;
 
+        }
 
-                    <img
-                        src="${image}"
-                        alt="${product.title || 'Women Watch'}"
-                        class="product-image"
-                        loading="lazy"
-                    >
 
 
-                    <!-- MATERIAL BADGE -->
+        /* =====================================================
+           RENDER PRODUCTS
+        ====================================================== */
 
-                    <span class="material-badge">
+        function renderProducts(products) {
 
-                        ${material}
 
-                    </span>
+            const grid =
+                document.getElementById(
+                    'productsGrid'
+                );
 
-                    ${stockBadge}
 
-                </div>
 
+            /*
+             * NO PRODUCTS
+             */
 
+            if (
+                products.length === 0
+            ) {
 
-                <!-- PRODUCT BODY -->
+                grid.innerHTML = `
 
-                <div class="product-body">
+                    <div class="empty-products">
 
+                        <i class="fa-solid fa-box-open"></i>
 
-                    <div>
+                        <p>
+                            Is category mein koi watch maujood nahi ha.
+                        </p>
 
-                        <h3 class="product-title">
-
-                            ${product.title || 'Women Watch'}
-
-                        </h3>
-
-
-                        <p class="product-description">
-
-                            ${description}
-
+                        <p>
+                            Dusri category ya price filter check karein.
                         </p>
 
                     </div>
 
+                `;
 
+                return;
 
-                    <!-- PRICE + DETAILS -->
-
-                    <div class="product-bottom">
-
-
-                        <span class="product-price">
-
-                            Rs. ${price}
-
-                        </span>
-
-
-                        <button
-                            type="button"
-                            class="details-button"
-                            onclick="event.stopPropagation(); goToDetail('${product._id}')"
-                        >
-
-                            <span>
-                                Details
-                            </span>
-
-                            <i class="fa-solid fa-chevron-right"></i>
-
-                        </button>
-
-
-                    </div>
-
-
-                </div>
-
-
-            </div>
-
-        `;
-
-    }).join('');
-
-}
+            }
 
 
 
-/* =====================================================
-   7. PRODUCT DETAIL PAGE
-===================================================== */
+            /*
+             * PRODUCT CARDS
+             */
 
-function goToDetail(productId) {
-
-    window.location.href =
-        `product-detail.html?id=${productId}`;
-
-}
+            grid.innerHTML =
+                products.map(
+                    product => {
 
 
+                        const image =
+                            product.images &&
+                            product.images.length > 0
+                                ? product.images[0]
+                                : 'images/placeholder.jpg';
 
 
-/* =====================================================
-   COMPACT PRICE DROPDOWN
-===================================================== */
-function setupPriceDropdown() {
-    const dropdown = document.getElementById('priceDropdown');
-    const toggle = document.getElementById('priceDropdownToggle');
-    const menu = document.getElementById('priceDropdownMenu');
-    const select = document.getElementById('priceSort');
-    const label = document.getElementById('priceDropdownLabel');
 
-    if (!dropdown || !toggle || !menu || !select || !label) return;
+                        const material =
+                            getMaterialName(
+                                product.material
+                            );
 
-    const closeMenu = () => {
-        dropdown.classList.remove('open');
-        menu.hidden = true;
-        toggle.setAttribute('aria-expanded', 'false');
-    };
 
-    toggle.addEventListener('click', () => {
-        const isOpen = !menu.hidden;
-        menu.hidden = isOpen;
-        dropdown.classList.toggle('open', !isOpen);
-        toggle.setAttribute('aria-expanded', String(!isOpen));
-    });
 
-    menu.querySelectorAll('.price-option').forEach(option => {
-        option.addEventListener('click', () => {
-            const value = option.dataset.value;
-            select.value = value;
-            label.textContent = option.textContent.trim();
-            menu.querySelectorAll('.price-option').forEach(item => {
-                item.classList.toggle('active', item === option);
+                        const title =
+                            escapeHTML(
+                                product.title
+                            );
+
+
+
+                        const safeImage =
+                            escapeHTML(
+                                image
+                            );
+
+
+
+                        const price =
+                            Number(
+                                product.price || 0
+                            ).toLocaleString();
+
+                        const stockValue =
+                            product.stock ?? product.quantity ?? product.stockQuantity;
+
+                        const isOutOfStock =
+                            product.inStock === false ||
+                            product.isAvailable === false ||
+                            (stockValue !== undefined && Number(stockValue) <= 0);
+
+
+
+                        return `
+
+                            <div
+                                onclick="goToDetail('${product._id}')"
+                                class="product-card"
+                            >
+
+
+                                <!-- PRODUCT IMAGE -->
+
+                                <div class="product-image-box">
+
+
+                                    <img
+                                        src="${safeImage}"
+                                        alt="${title}"
+                                        class="product-image"
+                                    >
+
+
+                                    <span
+                                        class="material-badge"
+                                    >
+                                        ${escapeHTML(material)}
+                                    </span>
+
+                                    <span class="stock-badge ${isOutOfStock ? 'out-of-stock' : ''}">
+                                        <span class="stock-pulse"></span>
+                                        ${isOutOfStock ? 'OUT OF STOCK' : 'IN STOCK'}
+                                    </span>
+
+                                </div>
+
+
+
+                                <!-- PRODUCT BODY -->
+
+                                <div class="product-body">
+
+
+                                    <div>
+
+                                        <h3
+                                            class="product-title"
+                                        >
+                                            ${title}
+                                        </h3>
+
+
+                                        <p
+                                            class="product-description"
+                                        >
+                                            Premium Quality Women Watch
+                                        </p>
+
+                                    </div>
+
+
+
+                                    <div
+                                        class="product-bottom"
+                                    >
+
+
+                                        <span
+                                            class="product-price"
+                                        >
+                                            Rs. ${price}
+                                        </span>
+
+
+
+                                        <button
+                                            type="button"
+                                            class="details-btn"
+                                            onclick="event.stopPropagation(); goToDetail('${product._id}')"
+                                        >
+
+                                            <span>
+                                                Details
+                                            </span>
+
+                                            <i
+                                                class="fa-solid fa-chevron-right"
+                                            ></i>
+
+                                        </button>
+
+
+                                    </div>
+
+
+                                </div>
+
+
+                            </div>
+
+                        `;
+
+                    }
+                ).join('');
+
+        }
+
+
+
+        /* =====================================================
+           PRODUCT DETAIL PAGE
+        ====================================================== */
+
+        function goToDetail(productId) {
+
+            window.location.href =
+                `product-detail.html?id=${productId}`;
+
+        }
+
+
+
+        /* =====================================================
+           PAGE LOAD
+        ====================================================== */
+
+        function setupPriceDropdown() {
+            const dropdown = document.getElementById('priceDropdown');
+            const toggle = document.getElementById('priceDropdownToggle');
+            const menu = document.getElementById('priceDropdownMenu');
+            const label = document.getElementById('priceSortLabel');
+            const hiddenSelect = document.getElementById('priceSort');
+
+            if (!dropdown || !toggle || !menu || !label || !hiddenSelect) return;
+
+            function closeMenu() {
+                menu.hidden = true;
+                dropdown.classList.remove('open');
+                toggle.setAttribute('aria-expanded', 'false');
+            }
+
+            toggle.addEventListener('click', function (event) {
+                event.stopPropagation();
+                const shouldOpen = menu.hidden;
+                menu.hidden = !shouldOpen;
+                dropdown.classList.toggle('open', shouldOpen);
+                toggle.setAttribute('aria-expanded', String(shouldOpen));
             });
-            closeMenu();
-            applyFilters();
+
+            menu.querySelectorAll('.price-option').forEach(option => {
+                option.addEventListener('click', function () {
+                    const value = this.dataset.value;
+                    hiddenSelect.value = value;
+                    label.textContent = this.textContent.trim();
+
+                    menu.querySelectorAll('.price-option').forEach(item => {
+                        item.classList.toggle('active', item === this);
+                    });
+
+                    closeMenu();
+                    applyFilters();
+                });
+            });
+
+            document.addEventListener('click', function (event) {
+                if (!dropdown.contains(event.target)) closeMenu();
+            });
+
+            document.addEventListener('keydown', function (event) {
+                if (event.key === 'Escape') closeMenu();
+            });
+        }
+
+        document.addEventListener('DOMContentLoaded', function () {
+            setupPriceDropdown();
+            fetchWomenProducts();
         });
-    });
-
-    document.addEventListener('click', event => {
-        if (!dropdown.contains(event.target)) closeMenu();
-    });
-
-    document.addEventListener('keydown', event => {
-        if (event.key === 'Escape') closeMenu();
-    });
-}
-
-/* =====================================================
-   8. INITIAL LOAD
-===================================================== */
-
-document.addEventListener(
-    'DOMContentLoaded',
-    function () {
-
-        setupPriceDropdown();
-        fetchWomenProducts();
-
-    }
-);
-
-</script>
 
 
-
-
+    </script>
 
 </body>
 </html>
-```
