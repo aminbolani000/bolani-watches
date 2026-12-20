@@ -1926,16 +1926,6 @@ button,a { -webkit-tap-highlight-color: transparent; }
                 <button class="gallery-card" type="button" aria-label="View gallery image 8"><img src="image name/galry/im8.jpg" alt="Pasha Fashion gallery image 8" loading="lazy"></button>
                 <button class="gallery-card" type="button" aria-label="View gallery image 9"><img src="image name/galry/im9.jpg" alt="Pasha Fashion gallery image 9" loading="lazy"></button>
                 <button class="gallery-card" type="button" aria-label="View gallery image 10"><img src="image name/galry/im10.jpg" alt="Pasha Fashion gallery image 10" loading="lazy"></button>
-                <button class="gallery-card" type="button" aria-label="View gallery image 11"><img src="image name/galry/im11.jpg" alt="Pasha Fashion gallery image 11" loading="lazy"></button>
-                <button class="gallery-card" type="button" aria-label="View gallery image 12"><img src="image name/galry/im12.jpg" alt="Pasha Fashion gallery image 12" loading="lazy"></button>
-                <button class="gallery-card" type="button" aria-label="View gallery image 13"><img src="image name/galry/im13.jpg" alt="Pasha Fashion gallery image 13" loading="lazy"></button>
-                <button class="gallery-card" type="button" aria-label="View gallery image 14"><img src="image name/galry/im14.jpg" alt="Pasha Fashion gallery image 14" loading="lazy"></button>
-                <button class="gallery-card" type="button" aria-label="View gallery image 15"><img src="image name/galry/im15.jpg" alt="Pasha Fashion gallery image 15" loading="lazy"></button>
-                <button class="gallery-card" type="button" aria-label="View gallery image 16"><img src="image name/galry/im16.jpg" alt="Pasha Fashion gallery image 16" loading="lazy"></button>
-                <button class="gallery-card" type="button" aria-label="View gallery image 17"><img src="image name/galry/im17.jpg" alt="Pasha Fashion gallery image 17" loading="lazy"></button>
-                <button class="gallery-card" type="button" aria-label="View gallery image 18"><img src="image name/galry/im18.jpg" alt="Pasha Fashion gallery image 18" loading="lazy"></button>
-                <button class="gallery-card" type="button" aria-label="View gallery image 19"><img src="image name/galry/im19.jpg" alt="Pasha Fashion gallery image 19" loading="lazy"></button>
-                <button class="gallery-card" type="button" aria-label="View gallery image 20"><img src="image name/galry/im20.jpg" alt="Pasha Fashion gallery image 20" loading="lazy"></button>
             </div>
         </div>
     </div>
@@ -2165,39 +2155,48 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 
-// GALLERY: slow native auto-scroll + manual mouse drag/touch swipe + full-screen viewer.
+// GALLERY: seamless continuous auto-scroll + manual drag/touch + full-screen viewer.
 document.addEventListener('DOMContentLoaded', () => {
     const viewport = document.querySelector('.gallery-viewport');
-    const cards = document.querySelectorAll('.gallery-card');
-    if (!viewport || !cards.length) return;
+    const track = viewport?.querySelector('.gallery-track');
+    if (!viewport || !track) return;
+
+    // Keep exactly 10 original image cards; duplicate them only for seamless looping.
+    const originals = Array.from(track.querySelectorAll('.gallery-card')).slice(0, 10);
+    track.innerHTML = '';
+    originals.forEach(card => track.appendChild(card));
+    originals.forEach(card => {
+        const clone = card.cloneNode(true);
+        clone.setAttribute('aria-hidden', 'true');
+        track.appendChild(clone);
+    });
 
     const viewer = document.createElement('div');
     viewer.className = 'gallery-fullscreen';
     viewer.id = 'galleryFullscreen';
     viewer.innerHTML = '<button type="button" class="gallery-back-btn" id="galleryBack">← Back</button><img id="galleryFullImage" alt="Full gallery image">';
     document.body.appendChild(viewer);
-
     const fullImage = viewer.querySelector('#galleryFullImage');
     const closeViewer = () => {
         viewer.classList.remove('active');
         document.body.style.overflow = '';
         fullImage.removeAttribute('src');
     };
-
-    cards.forEach(card => card.addEventListener('click', () => {
-        if (dragged) return;
-        const img = card.querySelector('img');
-        fullImage.src = img.src;
-        fullImage.alt = img.alt;
-        viewer.classList.add('active');
-        document.body.style.overflow = 'hidden';
-    }));
+    track.querySelectorAll('.gallery-card').forEach((card, index) => {
+        card.addEventListener('click', () => {
+            if (dragged) return;
+            const img = card.querySelector('img');
+            fullImage.src = img.src;
+            fullImage.alt = `Pasha Fashion gallery image ${(index % 10) + 1}`;
+            viewer.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        });
+    });
     viewer.querySelector('#galleryBack').addEventListener('click', closeViewer);
     document.addEventListener('keydown', event => {
         if (event.key === 'Escape' && viewer.classList.contains('active')) closeViewer();
     });
 
-    // Manual mouse drag. Mobile touch/trackpad swipe remains native.
     let down = false, startX = 0, scrollLeft = 0, dragged = false;
     viewport.addEventListener('pointerdown', event => {
         if (event.pointerType === 'touch' || event.button !== 0) return;
@@ -2218,28 +2217,20 @@ document.addEventListener('DOMContentLoaded', () => {
         if (dragged) { event.preventDefault(); event.stopPropagation(); dragged = false; }
     }, true);
 
-    // Native scrollLeft animation avoids transform-based scaling/blur.
-    let paused = false, direction = 1, lastTime = 0, frameId = 0;
-    const speed = 22; // pixels per second: slow and smooth
+    // Continuous one-way loop. Wrap at the original 10-card width (no reverse/pause).
+    let lastTime = 0, frameId = 0;
+    const speed = 34; // smooth pixels per second
     const animate = now => {
         if (!lastTime) lastTime = now;
         const delta = Math.min((now - lastTime) / 1000, 0.05);
         lastTime = now;
-        const max = viewport.scrollWidth - viewport.clientWidth;
-        if (!paused && !down && !viewer.classList.contains('active') && max > 0) {
-            let next = viewport.scrollLeft + direction * speed * delta;
-            if (next >= max) { next = max; direction = -1; }
-            else if (next <= 0) { next = 0; direction = 1; }
-            viewport.scrollLeft = next;
+        const loopWidth = track.scrollWidth / 2;
+        if (!down && !viewer.classList.contains('active') && loopWidth > 0) {
+            viewport.scrollLeft += speed * delta;
+            if (viewport.scrollLeft >= loopWidth) viewport.scrollLeft -= loopWidth;
         }
         frameId = requestAnimationFrame(animate);
     };
-    viewport.addEventListener('mouseenter', () => { paused = true; });
-    viewport.addEventListener('mouseleave', () => { paused = false; });
-    viewport.addEventListener('focusin', () => { paused = true; });
-    viewport.addEventListener('focusout', () => { paused = false; });
-    viewport.addEventListener('touchstart', () => { paused = true; }, {passive:true});
-    viewport.addEventListener('touchend', () => { paused = false; }, {passive:true});
     frameId = requestAnimationFrame(animate);
     window.addEventListener('pagehide', () => cancelAnimationFrame(frameId), {once:true});
 });
